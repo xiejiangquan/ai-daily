@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "e0289713",
+      "date": "2026-12-03",
+      "generated_at": "2026-12-03T06:22:35.939018+08:00",
+      "headline": "今日 AI 新闻速览（48 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "Elon Musk Makes Unsettling Prediction About The Future Of God In The Age Of AI",
+              "summary": "Elon Musk Makes Unsettling Prediction About The Future Of God In The Age Of AI\n \nElon Musk predicts that some humans will eventually worship artificial intelligence as a god, warning that the technolo",
+              "source": "Biztoc.com",
+              "url": "https://biztoc.com/x/04ee2b9a1f9c7ddf",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "China Rolls Out the Red Carpet for Kim Jong Un",
+              "summary": "Beijing wants to cement its No. 1 partner status. Pyongyang wants global leverage.",
+              "source": "Foreign Policy",
+              "url": "https://foreignpolicy.com/2026/12/01/north-korea-kim-state-visit-china-xi-russia-military-trade-us-trump/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Why every small business needs an AI policy as workplace adoption accelerates",
+              "summary": "As artificial intelligence becomes embedded in everyday working practices, small businesses face a growing challenge: how to benefit from the technology without exposing themselves to security breache",
+              "source": "Digital Journal",
+              "url": "https://www.digitaljournal.com/article/why-every-small-business-needs-an-ai-policy-as-workplace-adoption-accelerates/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "The rise of autonomous cyber warfare: Why AI could transform enterprise security in 2027",
+              "summary": "The organisations best positioned for this transition may not be those deploying the greatest number of AI agents, but those capable of demonstrating that their agents can act quickly, accurately and ",
+              "source": "Digital Journal",
+              "url": "https://www.digitaljournal.com/article/the-rise-of-autonomous-cyber-warfare-why-ai-could-transform-enterprise-security-in-2027/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "The case for optimism in the age of AI",
+              "summary": "It’s a lonely time to be optimistic about technology.  For generations, utopian computer scientists had dreamt of engineering genuinely intelligent machines. Now, their fondest wish is coming true — a",
+              "source": "Vox",
+              "url": "https://www.vox.com/politics/512799/steven-pinker-ai-progress-scott-alexander",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Purpose-built chatbot debunks conspiracy theories",
+              "summary": "In 2020, conspiracy theories that 5G cell towers were secretly spreading the coronavirus led to widespread panic and scores of arson attacks against telecommunications infrastructure across Europe and",
+              "source": "New Atlas",
+              "url": "https://newatlas.com/ai-humanoids/debunkbot-chatbot-debunks-conspiracy-theories/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Big Tech's Fusion Bet Gets a Reality Check From a Swiss Plasma Model",
+              "summary": "The artificial intelligence boom is causing a frantic energy buildout around the world. The massive current and projected electricity demand of hyperscale data centers is already extending the life of",
+              "source": "OilPrice.com",
+              "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Big-Techs-Fusion-Bet-Gets-a-Reality-Check-From-a-Swiss-Plasma-Model.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Children, AI, and chatbots",
+              "summary": "The 2026 Arthur Miller Lecture in Science and Ethics at MIT convened experts from industry and academic to discuss children&#039;s device and toy development in the age of artificial intelligence.",
+              "source": "Mit.edu",
+              "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "Google Search Console Now Shows Clicks From AI Overviews & AI Mode via @sejournal, @MattGSouthern: S",
+          "summary": ""
+        },
+        {
+          "topic": "Fox News Anchor Shannon Bream Repeatedly Defies Trump After His AI Demand: Fox News anchor Shannon B",
+          "summary": ""
+        },
+        {
+          "topic": "Deeper insights into your Search generative AI and property group performance in Search Console: Wit",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "9a5becdc",
       "date": "2026-12-02",
       "generated_at": "2026-12-02T00:59:31.806823+08:00",
@@ -2870,107 +2969,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "61dfd4cf",
-      "date": "2026-11-02",
-      "generated_at": "2026-11-02T15:11:58.487280+08:00",
-      "headline": "今日 AI 新闻速览（47 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "Taika Waititi Fumes At Critics In Instagram Meltdown After Klara And The Sun's Negative Reviews",
-              "summary": "Taika Waititi has hit back at critics who panned Klara and the Sun, calling them \"irrelevant\" and \"out of touch\" as his latest movie flops at the box office and earns his worst reviews to date.",
-              "source": "CBM (Comic Book Movie)",
-              "url": "https://comicbookmovie.com/sci_fi/taika-waititi-fumes-at-critics-in-instagram-meltdown-after-klara-and-the-suns-negative-reviews-a230744",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Ondo Brings Seven Tokenized Investment Portfolios to Solana",
-              "summary": "Ondo launched seven investment-portfolio tokens on Solana for eligible non-US investors. Its reported $45 million in earlier portfolio TVL refers to",
-              "source": "newsBTC",
-              "url": "https://www.newsbtc.com/news/ondo-brings-seven-tokenized-investment-portfolios-to-solana/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "PM Modi greets people of six states on foundation day",
-              "summary": "Prime Minister Narendra Modi offered greetings to residents of multiple Indian states on their foundation days, emphasizing their cultural significance. He acknowledged the contributions of people in ",
-              "source": "The Times of India",
-              "url": "https://economictimes.indiatimes.com/news/india/pm-modi-greets-people-of-six-states-on-foundation-day-madhya-pradesh-chhattisgarh-haryana-karnataka-tamil-nadu-keralam/articleshow/135418442.cms",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Before Buying Anthropic Stock, Here's What History Says About Investing in IPOs",
-              "summary": "After publicly releasing its S-1 filing on Oct. 26, the artificial intelligence (AI) start-up Anthropic is racing to go public as soon as the week of Nov. 16. That timeline gives investors less than a",
-              "source": "Biztoc.com",
-              "url": "https://biztoc.com/x/5231afd8d4e62f0f",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "FBI Links North Korea's TraderTraitor to Record $6.43 Billion Binance Crypto Heist",
-              "summary": "The U.S. Federal Bureau of Investigation (FBI) has officially attributed the theft of more than $6 billion in virtual assets to TraderTraitor, a North Korea-aligned elite hacking group also tracked as",
-              "source": "Internet",
-              "url": "https://thehackernews.com/2026/11/fbi-links-north-koreas-tradertraitor-to.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Anthropic AI Startup IPO: SpaceX-Style Surge or Tech Sell-Off?",
-              "summary": "Anthropic, the US technology company behind the Claude artificial intelligence platform, is preparing to go public within weeks in a flotation valued at",
-              "source": "Internewscast.com",
-              "url": "https://internewscast.com/business/anthropic-ai-startup-ipo-spacex-style-surge-or-tech-sell-off/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "What is the best deer feed recipe?",
-              "summary": "What is the Best Deer Feed Recipe? The best deer feed recipe is one that provides a balanced and nutritionally complete diet, specifically tailored to the deer’s needs during different seasons and lif",
-              "source": "Lifesciencesworld.com",
-              "url": "https://www.lifesciencesworld.com/what-is-the-best-deer-feed-recipe/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Do bears go after deodorant?",
-              "summary": "Do Bears Go After Deodorant? The Truth About Scent Attractants Yes, bears can be attracted to deodorant, particularly those with strong scents, as they are opportunistic omnivores with an incredibly k",
-              "source": "Lifesciencesworld.com",
-              "url": "https://www.lifesciencesworld.com/do-bears-go-after-deodorant/",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "Senator Patty Murray Accuses Trump of 'Health Care Sabotage' as Americans Face Higher Premiums, Medi",
-          "summary": ""
-        },
-        {
-          "topic": "The Newsletter Is Dead. Here’s How To Survive AI Agents | 152: What happens to your newsletter when ",
-          "summary": ""
-        },
-        {
-          "topic": "Kyro launches AI-powered investing platform for retail investors: Kyro connects more than 250 broker",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-02T00:59:31.806823+08:00",
+  "last_updated": "2026-12-03T06:22:35.939018+08:00",
   "total_days": 30
 }
