@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "6565e719",
+      "date": "2026-12-04",
+      "generated_at": "2026-12-04T09:43:28.720731+08:00",
+      "headline": "今日 AI 新闻速览（50 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "After 12-hour grilling, Nvidia CEO Jensen Huang asked to testify before US House panel",
+              "summary": "Nvidia CEO Jensen Huang has been summoned to a classified US House Intelligence Committee hearing on Wednesday (December 9) as Washington steps up",
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/world/us/after-12-hour-grilling-nvidia-ceo-jensen-huang-asked-to-testify-before-us-house-panel/articleshow/136396706.cms",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Snowflake’s stock surges as strong revenue growth and guidance outweigh earnings miss",
+              "summary": "Big data company Snowflake Inc. posted mixed financial results today but its revenue growth was so strong that investors appeared to forgive its lower-profit-per-share and instead pushed its stock pri",
+              "source": "SiliconANGLE News",
+              "url": "https://siliconangle.com/2026/12/02/snowflakes-stock-surges-as-strong-revenue-growth-and-guidance-outweigh-earnings-miss/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "AG Todd Blanche Pressed Over Whether Nvidia ‘Jeopardized’ National Security",
+              "summary": "He repeatedly dodged the question in a Fox News interview.",
+              "source": "HuffPost",
+              "url": "https://www.huffpost.com/entry/fox-news-host-presses-todd-blanche-nvidia-jeopardized-national-security_n_6b1098f4e4b06e99eba563f0",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "16-Oz Mrs. Meyer's Clean Day Pet Multi-Surface Cleaner (Orange Blossom) $4.80 w/ S&S",
+              "summary": "Amazon [amazon.com] has *16-Oz Mrs. Meyer's Clean Day Orange Blossom Pet Multi-Surface Cleaner* on sale for $6.85 - 25% off when you 'clip' the coupon on product page [amazon.com] - an additional 5%..",
+              "source": "Slickdeals.net",
+              "url": "https://slickdeals.net/f/20460720-16-oz-mrs-meyer-s-clean-day-orange-blossom-pet-multi-surface-cleaner-4-80-w-s-s-free-shipping-w-prime-or-on-35",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "AI cyberattacks stir business leaders on who should shoulder the costs",
+              "summary": "By Katie Paul and Jeffrey Dastin\nNEW YORK, Dec 2 (Reuters) - A boom in cyberattacks powered by artificial intelligence has business executives questioning whether the technology companies behind power",
+              "source": "Biztoc.com",
+              "url": "https://biztoc.com/x/50a33df0951acba8",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Floods, earthquakes, and a chef shortage are all signs that God hates socialism",
+              "summary": "Monday, The San Francisco Standard reported that SF is facing a shortage of private chefs due to a surge in demand from uber-wealthy AI tech workers.",
+              "source": "New York Post",
+              "url": "https://nypost.com/2026/12/02/opinion/floods-earthquakes-and-a-chef-shortage-are-divine-warnings/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "After announcing $17 billion to build its first data center in Wyoming, Google to spend another $17 billion in new Georgia data center campus",
+              "summary": "Google has announced a significant investment of $17 billion to develop a new data center campus in Columbia County, Georgia. This ambitious project is expected to create thousands of construction job",
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/after-announcing-17-billion-to-build-its-first-data-center-in-wyoming-google-to-spend-another-17-billion-in-new-georgia-data-center-campus/articleshow/136396335.cms",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Nvidia's Jensen Huang faces a widening inquiry as livid lawmakers demand answers",
+              "summary": "Nvidia CEO Jensen Huang faces mounting congressional scrutiny over alleged Chinese espionage links, possible diversion of AI chips to China and his relationship with US President Donald Trump. Lawmake",
+              "source": "Economictimes.com",
+              "url": "https://m.economictimes.com/news/international/world-news/nvidias-jensen-huang-faces-a-widening-inquiry-as-livid-lawmakers-demand-answers/articleshow/136396315.cms",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "Mastodon launches a big update with pop-out composer and a visual refresh: Mastodon is getting a big",
+          "summary": ""
+        },
+        {
+          "topic": "gateonai-mcp-server added to PyPI: MCP server for GateOnAI: search thousands of listed AI tools, bui",
+          "summary": ""
+        },
+        {
+          "topic": "31 social media AI prompts (+ how to write your own): AI can save you hours on social media, as long",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "e0289713",
       "date": "2026-12-03",
       "generated_at": "2026-12-03T06:22:35.939018+08:00",
@@ -2870,107 +2969,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "90a14e72",
-      "date": "2026-11-03",
-      "generated_at": "2026-11-03T15:32:07.264735+08:00",
-      "headline": "今日 AI 新闻速览（50 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "AI is said to influence the results of the next election in Sri Lanka.",
-              "summary": "Election observers have issued warnings that Sri Lanka's election process is facing severe risks due to modern technological challenges created by social media and artificial intelligence (AI). Mr. Ro",
-              "source": "Gossiplankanews.com",
-              "url": "https://english.gossiplankanews.com/2026/11/ai-is-said-to-influence-results-of-next.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Nasdaq Outlook: Is the worst over for AI-fuelled tech stocks?",
-              "summary": "Wall Street’s AI-led rally faced a sharp setback as the Nasdaq recorded its biggest single-day fall since June. Heavy losses in technology stocks reflected growing investor concerns over hyperscaler s",
-              "source": "The Times of India",
-              "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nasdaq-outlook-is-the-worst-over-for-ai-fuelled-tech-stocks/articleshow/135450038.cms",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "China's First Frontier AI Export Controls: Mofcom Announcement No. 48",
-              "summary": "Article URL: https://labs.cloudsecurityalliance.org/research/csa-research-note-china-ai-export-controls-announcement-48-2/\nComments URL: https://news.ycombinator.com/item?id=50334038\nPoints: 3\n# Comme",
-              "source": "Cloudsecurityalliance.org",
-              "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-china-ai-export-controls-announcement-48-2/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "DryDel: Investment drives competitiveness",
-              "summary": "DryDel Shipping’s strategy for renewing its fleet and strengthening its competitiveness was outlined by the company’s chief executive, Costas Delaportas, at the TradeWinds Shipowners Forum Japan 2026 ",
-              "source": "Naftemporiki.gr",
-              "url": "https://www.naftemporiki.gr/english/2183088/drydel-investment-drives-competitiveness/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "OTE announces improved figures despite competition",
-              "summary": "OTE Chairman and Chief Executive Kostas Nebis acknowledged pressure on retail prices from PPC’s entry into the fibre-to-the-home (FTTH) market and Starlink’s satellite broadband services, speaking to ",
-              "source": "Naftemporiki.gr",
-              "url": "https://www.naftemporiki.gr/english/2183086/ote-announces-improved-figures-despite-competition/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Inter, Icardi 5th? Milan-Inacio, Spalletti  at fans: AM news☀️",
-              "summary": "Serie A has a new outright leader: Lazio. The weekend brought us Inter's first defeat, as they fell to a disappointing loss against Milan in Saturday night's derby. It was Chivu's third defeat in thre",
-              "source": "Onefootball.com",
-              "url": "https://onefootball.com/en/news/inter-icardi-5th-milan-inacio-spalletti-at-fans-am-news-43711590",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "China’s graduate jobs crisis deepens as millions chase fewer opportunities",
-              "summary": "China’s annual graduation season has become a source of mounting anxiety for millions of young people entering the workforce. University campuses send record numbers of graduates into the job market, ",
-              "source": "Khabarhub.com",
-              "url": "https://english.khabarhub.com/2026/02/574052/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "OpenAI, ADNOC, G42 sign deal on AI capabilities",
-              "summary": "OpenAI signed on Monday an agreement with Abu Dhabi National Oil Company (ADNOC) and Abu Dhabi-based artificial intelligence company G42 on the integration of AI capabilities.The deal was signed amid ",
-              "source": "Biztoc.com",
-              "url": "https://biztoc.com/x/a4890f9a6a5905b0",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "Netanyahu’s Victory Sets Off Warnings of Global Catastrophe: Today,…. Netanyahu emerges as leader of",
-          "summary": ""
-        },
-        {
-          "topic": "Senator Patty Murray Accuses Trump of 'Health Care Sabotage' as Americans Face Higher Premiums, Medi",
-          "summary": ""
-        },
-        {
-          "topic": "The Newsletter Is Dead. Here’s How To Survive AI Agents | 152: What happens to your newsletter when ",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-03T06:22:35.939018+08:00",
+  "last_updated": "2026-12-04T09:43:28.720731+08:00",
   "total_days": 30
 }
