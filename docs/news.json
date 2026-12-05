@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "16e67eac",
+      "date": "2026-12-05",
+      "generated_at": "2026-12-05T16:45:52.847806+08:00",
+      "headline": "今日 AI 新闻速览（49 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "Indonesia’s sovereign wealth fund courts global investors across strategic sectors",
+              "summary": "Indonesia's sovereign wealth fund Danantara is in talks over $20 billion worth of digital infrastructure projects, an executive told CNBC.",
+              "source": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/04/indonesia-sovereign-wealth-fund-investment.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Reliance Foundation, Gates Foundation join hands to build communication network for social change",
+              "summary": "The first-of-its-kind initiative seeks to create a collaborative ecosystem for India's social development sector through knowledge-sharing, stronger networks and improved communication capabilities, p",
+              "source": "BusinessLine",
+              "url": "https://www.thehindubusinessline.com/news/reliance-foundation-gates-foundation-join-hands-to-build-communication-network-for-social-change/article71776353.ece",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "MyDigital ID financial integration under way, says ministry",
+              "summary": "The phased rollout aims to strengthen identity checks and curb impersonation, with compulsory use not yet being considered.",
+              "source": "Free Malaysia Today",
+              "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/04/mydigital-id-financial-integration-under-way-says-ministry",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "How do trail cameras work with cell phones?",
+              "summary": "How Do Trail Cameras Work With Cell Phones? A Comprehensive Guide Trail cameras with cell phone connectivity transmit captured images and videos wirelessly, allowing you to monitor your property or wi",
+              "source": "Lifesciencesworld.com",
+              "url": "https://www.lifesciencesworld.com/how-do-trail-cameras-work-with-cell-phones/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Elon Musk Backs Bitcoin’s Long-Term Future After 9% Drop",
+              "summary": "Elon Musk Bitcoin comments backed BTC's long-term future after a 9% slide, putting Tesla and SpaceX holdings and quantum security concerns in focus.\nThe post Elon Musk Backs Bitcoin’s Long-Term Future",
+              "source": "Bitcoinfoundation.org",
+              "url": "https://bitcoinfoundation.org/news/bitcoin/elon-musk-backs-bitcoins-long-term-future-after-9-drop/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": " Jorge Sampaoli close to taking charge of Algeria (reports)",
+              "summary": "A partnership that could pack a punch...According to several South American media outlets, led by TyC Sports, Jorge Sampaoli, the former Olympique de Marseille coach who managed Argentina at the 2018 ",
+              "source": "Onefootball.com",
+              "url": "https://onefootball.com/en/news/jorge-sampaoli-close-to-taking-charge-of-algeria-reports-43894781",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Bitcoin slumps to 28-mth low as AI security risks, rate fears weigh",
+              "summary": "Investing.com-- Bitcoin fell on Friday, extending recent losses and remaining at a 28-month low after a warning on artificial intelligence potentially compromising cryptographic standards battered cry",
+              "source": "Biztoc.com",
+              "url": "https://biztoc.com/x/928913ffcef9f788",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Nvidia faces challenges despite Huang's return, from congressional scrutiny to lack of successor",
+              "summary": "Nvidia faces challenges despite Huang's return, from congressional scrutiny to lack of successorksat.com",
+              "source": "KSAT San Antonio",
+              "url": "https://www.ksat.com/news/politics/2026/12/04/nvidia-faces-challenges-despite-huangs-return-from-congressional-scrutiny-to-lack-of-successor/",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "Brent Venables' Oklahoma Players Pose With Missouri Cheerleaders To Troll Rivals After Defeat: Oklah",
+          "summary": ""
+        },
+        {
+          "topic": "Google Updates Guidance On AI SEO With More Actionable Advice via @sejournal, @martinibuster: Google",
+          "summary": ""
+        },
+        {
+          "topic": "Mastodon launches a big update with pop-out composer and a visual refresh: Mastodon is getting a big",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "6565e719",
       "date": "2026-12-04",
       "generated_at": "2026-12-04T09:43:28.720731+08:00",
@@ -2870,107 +2969,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "a464a76c",
-      "date": "2026-11-04",
-      "generated_at": "2026-11-04T15:14:02.477600+08:00",
-      "headline": "今日 AI 新闻速览（48 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "Tenerife provide injury update on Jesús de Miguel ",
-              "summary": "CD Tenerife have issued a statement confirming the condition of player Jesús de Miguel, who was involved in a heavy collision with Andorra FC goalkeeper JesúsOwono during yesterday's match between t..",
-              "source": "Onefootball.com",
-              "url": "https://onefootball.com/en/news/tenerife-provide-injury-update-on-jesus-de-miguel-43716539",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Do all ram fish get along?",
-              "summary": "Do All Ram Fish Get Along? Unveiling the Social Dynamics of These Cichlids The answer to do all ram fish get along? is a resounding no. While generally peaceful, the success of keeping ram cichlids to",
-              "source": "Lifesciencesworld.com",
-              "url": "https://www.lifesciencesworld.com/do-all-ram-fish-get-along/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "As a global AI sell-offs rattle investors, Goldman Sachs touts ‘enormous opportunities’",
-              "summary": "The artificial intelligence (AI) boom could be a super-long cycle that would drive productivity and bring down costs, according to the chairmen of Morgan Stanley and Goldman Sachs, indicating that the",
-              "source": "Biztoc.com",
-              "url": "https://biztoc.com/x/45e08409620ced62",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Blackstone president calls for more equity to fund AI buildout as debt risks mount",
-              "summary": "The artificial intelligence infrastructure buildout will need more equity financing as lenders become increasingly exposed to the companies driving the buildout, Blackstone President Jon Gray said Tue",
-              "source": "Biztoc.com",
-              "url": "https://biztoc.com/x/8dea7fd762f6fdf3",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Global markets were already fragile. Big AI bets could break them",
-              "summary": "So far, the multitrillion-dollar spending splurge on artificial intelligence has propelled stock markets to record highs.",
-              "source": "Biztoc.com",
-              "url": "https://biztoc.com/x/7efa792edee7b7a6",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "South Carolina Senate race gets unexpectedly close after Lindsey Graham's sister Darline stumbles",
-              "summary": "Republican Sen. Darline Graham and Democrat Annie Andrews face off in a historic South Carolina election that will send the state’s first woman to the U.S. Senate",
-              "source": "Abcnews.com",
-              "url": "https://abcnews.com/Politics/wireStory/south-carolina-senate-race-gets-unexpectedly-close-after-137796325",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Çalha/Isaksen renewals, Juve/Roma moves  Milan rotation: morning news☀️",
-              "summary": "The Champions League returns tonight, with Inter and Roma facing Feyenoord and Manchester United respectively.The Nerazzurri need to regain their confidence after their derby defeat, while Gasperini's",
-              "source": "Onefootball.com",
-              "url": "https://onefootball.com/en/news/calhaisaksen-renewals-juveroma-moves-milan-rotation-morning-news-43716440",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "#AskNewser: ABC, Fox News and NewsNation Prepare for an Unpredictable Midterm Election Night",
-              "summary": "Network execs are preparing for a possible blue wave, but they're ready if voters deliver a surprise.",
-              "source": "Adweek",
-              "url": "https://www.adweek.com/tvnewser/asknewser-abc-fox-news-and-newsnation-prepare-for-an-unpredictable-midterm-election-night/",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "Netanyahu’s Victory Sets Off Warnings of Global Catastrophe: Today,…. Netanyahu emerges as leader of",
-          "summary": ""
-        },
-        {
-          "topic": "Senator Patty Murray Accuses Trump of 'Health Care Sabotage' as Americans Face Higher Premiums, Medi",
-          "summary": ""
-        },
-        {
-          "topic": "The Newsletter Is Dead. Here’s How To Survive AI Agents | 152: What happens to your newsletter when ",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-04T09:43:28.720731+08:00",
+  "last_updated": "2026-12-05T16:45:52.847806+08:00",
   "total_days": 30
 }
