@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "10f68e66",
+      "date": "2026-12-06",
+      "generated_at": "2026-12-06T16:30:47.654757+08:00",
+      "headline": "今日 AI 新闻速览（50 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "Go Türkiye’s new miniseries premieres",
+              "summary": "“Tell Me Troy,” the latest production in the miniseries collection created by Türkiye’s Tourism Promotion and Development Agency (TGA) under its Go Türkiye brand, has begun streaming on the brand’s di",
+              "source": "Hurriyet Daily News",
+              "url": "https://www.hurriyetdailynews.com/go-turkiyes-new-miniseries-premieres-230180",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "steuermaschine 0.15.1",
+              "summary": "The artificial helmsman: a coordinator CLI that steers work from a change to a live release, for AI agents and a human owner.",
+              "source": "Pypi.org",
+              "url": "https://pypi.org/project/steuermaschine/0.15.1/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Can chickens eat dry uncooked oatmeal?",
+              "summary": "Can Chickens Eat Dry Uncooked Oatmeal? Unveiling the Truth Yes, chickens can eat dry, uncooked oatmeal, and it can even be a nutritious and convenient addition to their diet in moderation. Offering ch",
+              "source": "Lifesciencesworld.com",
+              "url": "https://www.lifesciencesworld.com/can-chickens-eat-dry-uncooked-oatmeal/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Pantone Just Named Its 2027 Color of the Year but You Don’t Need to Repaint Your Walls to Use It",
+              "summary": "Every December, Pantone’s Color of the Year announcement introduces another shade for homeowners to consider, but incorporating a new color into an existing interior doesn’t have to involve paint, wal",
+              "source": "Homedit.com",
+              "url": "https://www.homedit.com/pantone-just-named-its-2027-color-of-the-year-but-you-dont-need-to-repaint-your-walls-to-use-it/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Why bitcoin and crypto are falling due to cybersecurity scare",
+              "summary": "Bitcoin has dropped below $US50,000 for the first time in three years, along with other cryptocurrencies. Here is why computing and AI could pose a risk.",
+              "source": "ABC News (AU)",
+              "url": "https://www.abc.net.au/news/2026-12-05/cybersecurity-risk-scares-bitcoin-cryptocurrencies-down/107465566",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "☕️ Today's 5 stories: a telltale chip, a bill and drama at Old Trafford",
+              "summary": "A Saturday packed with football kicks off here with the day's five best stories.A snitch of a ball, a legend sending in the bill, and some kids who will never fight over the number 10 shirt. Pour your",
+              "source": "Onefootball.com",
+              "url": "https://onefootball.com/en/news/todays-5-stories-a-telltale-chip-a-bill-and-drama-at-old-trafford-43901160",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Nvidia boss Huang said ‘I don’t know’ or ‘I do not recall’ over 250 times in testimony",
+              "summary": "Scandal-hit Jensen Huang faced lengthy questioning during a closed-door interview with US committees earlier this week",
+              "source": "The Irish Times",
+              "url": "https://www.irishtimes.com/business/2026/12/05/nvidia-boss-huang-said-i-dont-know-or-i-do-not-recall-over-250-times-in-testimony/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Why won’t my ferret use the litter box?",
+              "summary": "Why Is My Furry Friend Failing Potty Training? Understanding Why Your Ferret Won’t Use the Litter Box Why won’t my ferret use the litter box? It’s often due to a combination of their natural instincts",
+              "source": "Lifesciencesworld.com",
+              "url": "https://www.lifesciencesworld.com/why-wont-my-ferret-use-the-litter-box/",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "Brent Venables' Oklahoma Players Pose With Missouri Cheerleaders To Troll Rivals After Defeat: Oklah",
+          "summary": ""
+        },
+        {
+          "topic": "Google Updates Guidance On AI SEO With More Actionable Advice via @sejournal, @martinibuster: Google",
+          "summary": ""
+        },
+        {
+          "topic": "Mastodon launches a big update with pop-out composer and a visual refresh: Mastodon is getting a big",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "16e67eac",
       "date": "2026-12-05",
       "generated_at": "2026-12-05T16:45:52.847806+08:00",
@@ -2870,107 +2969,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "816b268a",
-      "date": "2026-11-05",
-      "generated_at": "2026-11-05T15:41:47.171923+08:00",
-      "headline": "今日 AI 新闻速览（50 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "US AI data centres turn to retired jet engines to meet power demand",
-              "summary": "With AI infrastructure driving electricity demand, US data centre operators are turning to retired aircraft engines converted into generators to secure power faster",
-              "source": "Business Standard",
-              "url": "https://www.business-standard.com/world-news/us-ai-data-centres-turn-to-retired-jet-engines-to-meet-power-demand-126110400768_1.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "How do deer get water in the winter?",
-              "summary": "How Deer Get Water in the Winter: A Survival Guide Deer survive the winter months by accessing water from a variety of sources, including melting snow and ice, open streams and rivers, and even the mo",
-              "source": "Lifesciencesworld.com",
-              "url": "https://www.lifesciencesworld.com/how-do-deer-get-water-in-the-winter/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "️ Jesús de Miguel remembered, Champions League Wednesday's front pages",
-              "summary": "Football is in shock. The death of Jesús de Miguel has stunned the entire sporting world on a Tuesday to forget.On days like this, there is little point in talking about the Champions League or the s.",
-              "source": "Onefootball.com",
-              "url": "https://onefootball.com/en/news/jesus-de-miguel-remembered-champions-league-wednesdays-front-pages-43722678",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Tokyo Shares Tumble Wednesday Despite Strong Corporate Earnings",
-              "summary": "Japan's Nikkei 225 Stock Average closed at 62,188.63 on Wednesday, November 4, 2026, falling 893.23 points, or 1.42%, from the previous trading session as heavy selling in semiconductor and artificial",
-              "source": "Newsonjapan.com",
-              "url": "https://newsonjapan.com/article/151246.php",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "We have the most powerful technology in history, and we’re using it to stop hiring young people",
-              "summary": "We hold the most powerful technology in human history, and so far corporate America is mostly using it to write marketing copy and cut headcount.\nThrough September, U.S. employers announced 573,195 jo",
-              "source": "Biztoc.com",
-              "url": "https://biztoc.com/x/a49fea7cf2973b42",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Nurses Given Two Hours of Training Used AI Guidance to Capture Usable Heart Scans for 4,597 Rural Adults",
-              "summary": "In a preliminary study, rural nurses and CT technicians used AI guidance to capture heart ultrasound images, with experts rating more than 99% adequate for measurements.",
-              "source": "Medical Daily",
-              "url": "https://www.medicaldaily.com/ai-guided-heart-ultrasounds-rural-health-workers-480778",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Apple 27.3 developer beta brings Siri AI, Health app and Audio Intelligence",
-              "summary": "Apple's latest software updates in beta expand AI capabilities across its ecosystem, bringing new Siri features, a redesigned Health app, Apple Watch upgrades, fitness tools, and more",
-              "source": "Business Standard",
-              "url": "https://www.business-standard.com/technology/tech-news/apple-27-3-developer-beta-brings-siri-ai-health-app-and-audio-intelligence-126110400719_1.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Democrats win Congress: How they did it, and what it means",
-              "summary": "With control of Congress, Democrats can challenge Trump’s agenda through subpoenas, confirmation votes.",
-              "source": "Al Jazeera English",
-              "url": "https://www.aljazeera.com/news/2026/11/4/democrats-win-the-us-senate-what-does-this-mean",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "How Gen Digital built Norton Revamp’s AI-curated News Engine with Amazon Bedrock AgentCore Web Searc",
-          "summary": ""
-        },
-        {
-          "topic": "Arthur Hayes Sees Bitcoin Weakness Until Fed or Banks Expand Balance Sheets: BTC price prediction tu",
-          "summary": ""
-        },
-        {
-          "topic": "Netanyahu’s Victory Sets Off Warnings of Global Catastrophe: Today,…. Netanyahu emerges as leader of",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-05T16:45:52.847806+08:00",
+  "last_updated": "2026-12-06T16:30:47.654757+08:00",
   "total_days": 30
 }
