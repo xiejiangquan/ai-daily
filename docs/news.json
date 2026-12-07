@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "d4ba8495",
+      "date": "2026-12-07",
+      "generated_at": "2026-12-07T17:25:56.452008+08:00",
+      "headline": "今日 AI 新闻速览（49 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "Employers ranked AI tool skills last of 8 in a Gallup survey of 2,500 hiring managers. Communication came first, at 83%",
+              "summary": "As artificial intelligence reshapes the job market, young professionals may feel pressure to master the latest technology to land their first job. But employers value a skill that predates AI: knowing",
+              "source": "Biztoc.com",
+              "url": "https://biztoc.com/x/8165f8b5b2ae4a4b",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Robert Kiyosaki Cites $230K Bitcoin Purchase Figure After Crypto Exit",
+              "summary": "Robert Kiyosaki Bitcoin claims cite a $230K purchase figure above the reported record, but his wording leaves the cost per coin unclear after his exit.\nThe post Robert Kiyosaki Cites $230K Bitcoin Pur",
+              "source": "Bitcoinfoundation.org",
+              "url": "https://bitcoinfoundation.org/news/bitcoin/robert-kiyosaki-cites-230k-bitcoin-purchase-figure-after-crypto-exit/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
+              "summary": "The announcement comes after the companies said they had discovered weaknesses in existing systems.",
+              "source": "Al Jazeera English",
+              "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Ohio State football opting out of a bowl game brings strong opinions. Mailbox",
+              "summary": "Dispatch readers share their thoughts on Ohio State football and other topics",
+              "source": "Fci Academy",
+              "url": "https://www.dispatch.com/story/sports/columns/2026/12/06/many-fans-dont-understand-ohio-state-opting-out-of-a-bowl-game/93088357007/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Invest Telagnana Global Summit 2026: Govt to unveil 13 policies, 51 industrial parks",
+              "summary": "Telangana to unveil 13 policies, 51 industrial parks at Invest Telangana Summit, attracting global delegates across tech, defense, and industry.",
+              "source": "BusinessLine",
+              "url": "https://www.thehindubusinessline.com/news/invest-telagnana-global-summit-2026-govt-to-unveil-13-policies-51-industrial-parks/article71783398.ece",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Indonesia strengthens chip ecosystem following OECD recommendations",
+              "summary": "Indonesia is accelerating efforts to strengthen its national semiconductor ecosystem following recommendations from the Organisation for Economic Co-operation ...",
+              "source": "Antaranews.com",
+              "url": "https://en.antaranews.com/news/447863/indonesia-strengthens-chip-ecosystem-following-oecd-recommendations",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Warnings that AI could trigger 'human extinction' are over the top, says Labour minister who insists tech could be 'transformational' for Britain",
+              "summary": "Business Secretary Jonathan Reynolds said that comments by an Anthropic investor were 'hyperbolic' as he insisted the technology could be 'transformational' for the UK.",
+              "source": "Dailymail.com",
+              "url": "https://www.dailymail.com/news/article-16348687/Warnings-AI-trigger-human-extinction-OTT-Labour-minister.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "How fear is gripping crypto world as $1.2 bn worth of Bitcoins move from old, ‘sleepy wallets’ to new ones—What happened",
+              "summary": "Sudden movement in some of the oldest wallets in existence holding Bitcoin is stirring fears over the cryptocurrency’s long-term security, and stirring a market already hit threat from artificial inte",
+              "source": "Livemint",
+              "url": "https://www.livemint.com/money/how-fear-grips-crypto-world-1-2-bn-worth-bitcoins-move-from-old-sleepy-wallets-to-new-security-concerns-ai-what-happened-11796528307855.html",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "X Statistics: Users, Advertising, and How Marketers Use the Platform: Get the X statistics that hold",
+          "summary": ""
+        },
+        {
+          "topic": "Brent Venables' Oklahoma Players Pose With Missouri Cheerleaders To Troll Rivals After Defeat: Oklah",
+          "summary": ""
+        },
+        {
+          "topic": "Google Updates Guidance On AI SEO With More Actionable Advice via @sejournal, @martinibuster: Google",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "10f68e66",
       "date": "2026-12-06",
       "generated_at": "2026-12-06T16:30:47.654757+08:00",
@@ -2870,107 +2969,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "66ae741a",
-      "date": "2026-11-06",
-      "generated_at": "2026-11-06T15:38:30.497020+08:00",
-      "headline": "今日 AI 新闻速览（50 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "Psychic Charlatans Are Angry AI Is Stealing Even Their Mystical Livelihoods",
-              "summary": "Not even psychic readers divining the future are safe from the ever-encroaching threat of AI stealing every possible job.",
-              "source": "Jezebel",
-              "url": "https://www.jezebel.com/psychics-angry-at-ai-stealing-customers-psychic-reading-apps-urban-mystic-your-ai-psychic",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Piero Cipollone: Shaping the future of money",
-              "summary": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purch",
-              "source": "Europa.eu",
-              "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261105~6495a0df6f.en.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "24-hour arrest deadline starts from detention, not formal arrest: SC",
-              "summary": "The Supreme Court ruled that the 24-hour period for producing an accused before a magistrate begins from the time of detention, not when the investigating agency formally records the arrest",
-              "source": "Business Standard",
-              "url": "https://www.business-standard.com/india-news/24-hour-arrest-deadline-starts-from-detention-not-formal-arrest-sc-126110500813_1.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "SC rules 24-hour arrest deadline begins from detention, not formal arrest",
-              "summary": "The Supreme Court on Thursday ruled that the 24-hour constitutional deadline for producing an arrested person before a magistrate begins from the moment he is detained, and not from the time the polic",
-              "source": "Business Standard",
-              "url": "https://www.business-standard.com/india-news/sc-rules-24-hour-arrest-deadline-begins-from-detention-not-formal-arrest-126110500753_1.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "OIEquestra: Bringing Young AI Innovators and Enterprise Technology Together",
-              "summary": "Newgen Software's nationwide hackathon attracted 1,800 teams from over 30 institutions, encouraging students to address real-world challenges through NewgenONE platform. India's emerging technology ta",
-              "source": "Business Standard",
-              "url": "https://www.business-standard.com/content/specials/oiequestra-bringing-young-ai-innovators-and-enterprise-technology-together-126110301914_1.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Google to Disable Search for Schools That Refuse AI Tools",
-              "summary": "Google has sparked criticism after announcing that schools refusing to allow students to use artificial intelligence will also lose access to Google Search, effectively forcing educators to choose bet",
-              "source": "Sankakucomplex.com",
-              "url": "https://news.sankakucomplex.com/n/-Xc4czQ_p4DQZ0zpIGU3lw",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Younger 0.1.1",
-              "summary": "A Younger Project for Artificial Intelligence: Datasets, Benchmarks, and Applications.",
-              "source": "Pypi.org",
-              "url": "https://pypi.org/project/younger/0.1.1/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Rs 40,000 crore in 13 days! Is the great FII reversal finally here to save Nifty bulls?",
-              "summary": "Foreign institutional investors have pumped nearly Rs 40,000 crore into Indian equities in 13 trading sessions, raising hopes of a sustained reversal after months of heavy selling. Falling crude oil p",
-              "source": "The Times of India",
-              "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-40000-crore-in-13-days-is-the-great-fii-reversal-finally-here-to-save-nifty-bulls/articleshow/135563005.cms",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "How Gen Digital built Norton Revamp’s AI-curated News Engine with Amazon Bedrock AgentCore Web Searc",
-          "summary": ""
-        },
-        {
-          "topic": "Arthur Hayes Sees Bitcoin Weakness Until Fed or Banks Expand Balance Sheets: BTC price prediction tu",
-          "summary": ""
-        },
-        {
-          "topic": "Netanyahu’s Victory Sets Off Warnings of Global Catastrophe: Today,…. Netanyahu emerges as leader of",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-06T16:30:47.654757+08:00",
+  "last_updated": "2026-12-07T17:25:56.452008+08:00",
   "total_days": 30
 }
