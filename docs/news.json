@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "24ea47ae",
+      "date": "2026-12-12",
+      "generated_at": "2026-12-12T00:03:17.621284+08:00",
+      "headline": "今日 AI 新闻速览（50 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "AI Agents Suspected of Targeting State Unemployment Insurance Systems",
+              "summary": "States are scrambling to secure unemployment systems amid suspicious claims activity and concerns that AI agents are exploiting vulnerabilities.\nThe post AI Agents Suspected of Targeting State Unemplo",
+              "source": "Legalinsurrection.com",
+              "url": "https://legalinsurrection.com/2026/12/ai-agents-suspected-of-targeting-state-unemployment-insurance-systems/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "TSMC Arizona’s Apple Silicon production hits 100 million milestone as fifth fab breaks ground",
+              "summary": "Apple has confirmed that Taiwan Semiconductor Manufacturing Company's fabrication complex in Phoenix, Arizona, will produce more…\nThe post TSMC Arizona’s Apple Silicon production hits 100 million mile",
+              "source": "Macdailynews.com",
+              "url": "https://macdailynews.com/2026/12/10/tsmc-arizonas-apple-silicon-production-hits-100-million-milestone-as-fifth-fab-breaks-ground/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Rise in cyber attacks sounds a warning for business and consumers – Editorial",
+              "summary": "OPINION: Security gaps can now be exploited in hours or days, experts say.",
+              "source": "New Zealand Herald",
+              "url": "https://www.nzherald.co.nz/business/rise-in-cyberattacks-sounds-a-warning-for-both-business-and-consumers-editorial/premium/RIQDOIAXMRDNLBMAWTC6ASFIH4/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "The AI Supply Chain Is Becoming Systemically Fragile",
+              "summary": "The convergence of computational concentration, financial interdependence, geopolitical competition and accelerating cryptographic research requires a fundamental reassessment of enterprise supply cha",
+              "source": "Logisticsviewpoints.com",
+              "url": "https://logisticsviewpoints.com/2026/12/10/the-ai-supply-chain-is-becoming-systemically-fragile/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Mount Maunganui hero Lisa Maclennan leads Herald’s 2026 list of top Kiwis",
+              "summary": "Travis Maclennan says it brings some comfort to see Lisa recognised after Mount landslide.",
+              "source": "New Zealand Herald",
+              "url": "https://www.nzherald.co.nz/nz/mount-maunganui-hero-lisa-maclennan-leads-heralds-2026-list-of-top-kiwis/JR4N4MAM3JAXZIKI6MYKWF2KXQ/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Glaciers, Memory, Myth, and Saga: Andri Snær Magnason’s On Time and Water",
+              "summary": "A book about climate and glaciers that is also an epic act of storytelling and myth...\nThe post Glaciers, Memory, Myth, and Saga: Andri Snær Magnason’s On Time and Water appeared first on Reactor.",
+              "source": "Reactormag.com",
+              "url": "https://reactormag.com/glaciers-memory-myth-and-saga-andri-snaer-magnasons-on-time-and-water/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "New Zealand needs more data centres to grow our economy. We’ll be paying for them regardless – Simon Bridges",
+              "summary": "OPINION: New Zealand is a favoured nation to piggyback off the world's AI superpower.",
+              "source": "New Zealand Herald",
+              "url": "https://www.nzherald.co.nz/nz/new-zealand-needs-more-data-centres-to-grow-our-economy-well-be-paying-for-them-regardless-simon-bridges/premium/WHMV5GE6YFGH7FL4QMCJSAHYYE/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Microsoft’s New Free AI Controls Your Android Offline",
+              "summary": "Microsoft has introduced Sico-GUI, a new family of free artificial intelligence models designed to run locally on smartphones and autonomously navigate Android apps without requiring an internet conne",
+              "source": "Ubergizmo",
+              "url": "https://www.ubergizmo.com/2026/12/microsofts-new-free-ai/",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "Selling on TikTok, $5 Meta Ads, and Industry News: Training budget left for 2026? Put it toward Soci",
+          "summary": ""
+        },
+        {
+          "topic": "180+ Social Media Holidays for 2027: Your Full Calendar (+ Post Ideas): Every 2027 social media holi",
+          "summary": ""
+        },
+        {
+          "topic": "AI social media assistant: What it does and how to choose one: Save time with an AI social media ass",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "5cfa1913",
       "date": "2026-12-10",
       "generated_at": "2026-12-10T23:01:09.805291+08:00",
@@ -2771,206 +2870,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "5d83ce08",
-      "date": "2026-11-11",
-      "generated_at": "2026-11-11T15:28:58.927911+08:00",
-      "headline": "今日 AI 新闻速览（50 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "What animal makes hermit crab shells?",
-              "summary": "What Animal Makes Hermit Crab Shells? Unveiling the Truth The answer is definitive: No animal makes shells specifically for hermit crabs. Instead, hermit crabs rely on the discarded shells of other cr",
-              "source": "Lifesciencesworld.com",
-              "url": "https://www.lifesciencesworld.com/what-animal-makes-hermit-crab-shells/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "House martin artificial nests scheme set to expand",
-              "summary": "The artificial nests are more robust than the endangered migratory birds' own mud creations.",
-              "source": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/c64g1ge73y8lo",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Anthropic Lawsuit: Anthropic Faces Lawsuit Over Misleading Claude Subscription Marketing, ETBrandEquity",
-              "summary": "A federal court has instructed Anthropic to respond to allegations regarding deceptive advertising practices, detractors assert that the Claude Max subscription misrepresents the usage allowances in c",
-              "source": "The Times of India",
-              "url": "https://brandequity.economictimes.indiatimes.com/news/digital/anthropic-must-face-lawsuit-over-claude-subscription-marketing/135700326",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "AI Using Apple and Samsung Smartwatch ECGs Flagged Weak Heart Pumping, but Watches Disagreed for 9% of Patients",
-              "summary": "A preliminary study found an AI model could identify weakened heart pumping from Apple Watch and Samsung Galaxy Watch ECGs, but results conflicted in 9% of patients.",
-              "source": "Medical Daily",
-              "url": "https://www.medicaldaily.com/ai-smartwatch-ecg-weak-heart-pumping-conflicting-results-481042",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Do red snappers lay eggs?",
-              "summary": "Do Red Snappers Lay Eggs? The Truth About Red Snapper Reproduction Yes, red snappers absolutely lay eggs. They are oviparous, meaning they reproduce by laying eggs that hatch outside the mother’s body",
-              "source": "Lifesciencesworld.com",
-              "url": "https://www.lifesciencesworld.com/do-red-snappers-lay-eggs/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "China's trade surplus surpasses $1 trillion for a 2nd straight year, as exports surge 35%",
-              "summary": "China's trade surplus surpasses $1 trillion for a 2nd straight year, as exports surge 35%clickondetroit.com",
-              "source": "WDIV ClickOnDetroit",
-              "url": "https://www.clickondetroit.com/news/2026/11/10/chinas-trade-surplus-surpasses-1-trillion-for-a-2nd-straight-year-as-exports-surge-35/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Goldman Sachs names top China internet stocks heading into Q3 earnings",
-              "summary": "Investing.com -- Goldman Sachs has identified leading China internet stocks, citing opportunities in gaming, cloud computing, artificial intelligence and improving profitability across online transact",
-              "source": "Biztoc.com",
-              "url": "https://biztoc.com/x/33818a274eb91f2c",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "‘Artificial’ Star Andrew Garfield Recalls Believing OpenAI’s Sam Altman Was ‘Genuinely Great’ and Could Be ‘My Future Best Friend’",
-              "summary": "Andrew Garfield’s portrayal of Sam Altman in “Artificial” is less than flattering, but there was a time when the actor deeply admired the OpenAI co-founder and CEO. “The first time I saw Sam, he was t",
-              "source": "Variety",
-              "url": "https://variety.com/2026/film/columns/artificial-andrew-garfield-sam-altman-great-best-friend-1236943645/",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "⚡ Weekly Recap: SSHole Exploited, APT Root RCE, Robot Takeovers, 15K Hacked Sites, and More: A syste",
-          "summary": ""
-        },
-        {
-          "topic": "How Gen Digital built Norton Revamp’s AI-curated News Engine with Amazon Bedrock AgentCore Web Searc",
-          "summary": ""
-        },
-        {
-          "topic": "Arthur Hayes Sees Bitcoin Weakness Until Fed or Banks Expand Balance Sheets: BTC price prediction tu",
-          "summary": ""
-        }
-      ]
-    },
-    {
-      "id": "3fc94568",
-      "date": "2026-11-10",
-      "generated_at": "2026-11-10T15:59:05.231864+08:00",
-      "headline": "今日 AI 新闻速览（47 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "Rubio will discuss Iran, Ukraine, AI and more with G7 allies in France",
-              "summary": "Secretary of State Marco Rubio will meet his counterparts from the Group of 7 industrialized democracies this week",
-              "source": "Abcnews.com",
-              "url": "https://abcnews.com/International/wireStory/rubio-discuss-iran-ukraine-ai-g7-allies-france-137965744",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Stand collapses mid-match: fans fall through the floor",
-              "summary": "A frightening moment in Norway’s Eliteserien! A stand collapsed during a top-flight match, forcing away fans to be evacuated. It happened yesterday in the 40th minute of the match between Tromsø IL...",
-              "source": "Onefootball.com",
-              "url": "https://onefootball.com/en/news/stand-collapses-mid-match-fans-fall-through-the-floor-43749852",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "☀️ Juve, 3 back soon! Inter, 4 new deals  Allegri: morning news",
-              "summary": "The international break brings major developments at Serie A's biggest clubs. Juventus are looking to welcome back several injured players, Milan have given their squad a week off, and Inter are prepa",
-              "source": "Onefootball.com",
-              "url": "https://onefootball.com/en/news/juve-3-back-soon-inter-4-new-deals-allegri-morning-news-43749790",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Do hedgehogs eat maggots?",
-              "summary": "Do Hedgehogs Eat Maggots? A Grubby Gastronomic Guide Yes, hedgehogs do eat maggots, often readily consuming them as part of their insectivorous diet, especially in the wild. Maggots represent a valuab",
-              "source": "Lifesciencesworld.com",
-              "url": "https://www.lifesciencesworld.com/do-hedgehogs-eat-maggots/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "370 Books in 20 months: South African author defends her use of AI",
-              "summary": "South African writer Coral Hart has published more than 370 books since February 2025 using artificial intelligence, a process she passionately defends despite criticism and threats.",
-              "source": "eNCA",
-              "url": "https://www.enca.com/lifestyle/370-books-20-months-sa-author-defends-her-use-ai",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "What time do squirrels wake up?",
-              "summary": "What Time Do Squirrels Wake Up?: A Deep Dive Squirrels are generally early risers, typically waking up around sunrise, though the precise time can vary depending on the season, location, and specific ",
-              "source": "Lifesciencesworld.com",
-              "url": "https://www.lifesciencesworld.com/what-time-do-squirrels-wake-up/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Can DeepSeek challenge OpenAI, Anthropic in AI agents as Harness adoption takes off?",
-              "summary": "DeepSeek’s Harness artificial intelligence agent framework has reached 1.54 million daily active users less than three months after launch, the Chinese AI champion said on Sunday, marking rapid growth",
-              "source": "Biztoc.com",
-              "url": "https://biztoc.com/x/bcf282e2c85e52dc",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "KFF Health News: Democrats’ election rout is poised to dramatically reorder federal health policy",
-              "summary": "Democrats’ decisive sweep of the U.S. House and Senate in Tuesday’s elections will reshape the direction of federal health policy — setting the stage for oversight investigations, a legislative push",
-              "source": "Magnoliareporter",
-              "url": "https://www.magnoliareporter.com/news_and_business/regional_news/article_1f8c5230-ccde-4a68-8550-2ce2917a5376.html",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "How Gen Digital built Norton Revamp’s AI-curated News Engine with Amazon Bedrock AgentCore Web Searc",
-          "summary": ""
-        },
-        {
-          "topic": "Arthur Hayes Sees Bitcoin Weakness Until Fed or Banks Expand Balance Sheets: BTC price prediction tu",
-          "summary": ""
-        },
-        {
-          "topic": "Netanyahu’s Victory Sets Off Warnings of Global Catastrophe: Today,…. Netanyahu emerges as leader of",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-10T23:01:09.805291+08:00",
-  "total_days": 30
+  "last_updated": "2026-12-12T00:03:17.621284+08:00",
+  "total_days": 29
 }
