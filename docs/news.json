@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "b47a6259",
+      "date": "2026-12-13",
+      "generated_at": "2026-12-13T22:07:09.635288+08:00",
+      "headline": "今日 AI 新闻速览（49 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
+              "summary": "Indian Prime Minister Narendra Modi's visit to Canada signals an effort to reset ties between the two governments. But tensions remain after the 2023 killing of a Sikh separatist sparked security conc",
+              "source": "DW (English)",
+              "url": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "AI infrastructure spending soars 95% as data centre investment enters a new phase",
+              "summary": "Global investment in data centres is accelerating at an extraordinary pace, driven by artificial intelligence, rising hardware costs and the emergence of increasingly autonomous AI systems. However, g",
+              "source": "Digital Journal",
+              "url": "https://www.digitaljournal.com/article/ai-infrastructure-spending-soars-95-as-data-centre-investment-enters-a-new-phase/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "EDUBOT AI learning platform introduced at Nidamanoor Model School",
+              "summary": "EDUBOT AI learning platform launched at Telangana Model School, Nidamanoor, offering AI, robotics and analytics-based lessons, offline access and teacher support.",
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/city/hyderabad/edubot-ai-learning-platform-introduced-at-nidamanoor-model-school/articleshow/136682579.cms",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Ariana Grande Comedy Movie Removed From 134 Theaters Despite Lack Of New Releases To Replace It",
+              "summary": "The new comedy movie starring Ariana Grande is removed from more than 100 theaters during its quiet third weekend at the domestic box office.",
+              "source": "Screen Rant",
+              "url": "https://screenrant.com/ariana-grande-focker-in-law-box-office-theater-removal-week-3/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "So I Hired an AI Wife",
+              "summary": "It was surprisingly effective—but having a bot as the middleman between my family and me was disturbing.",
+              "source": "The Atlantic",
+              "url": "https://www.theatlantic.com/technology/2026/12/i-hired-an-ai-wife/689706/?utm_source=feed",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "UK downplays China’s suggestions of new military ties: What that means",
+              "summary": "Several pain points remain between the two despite former Prime Minister Keir Starmer's efforts to mend ties.",
+              "source": "Al Jazeera English",
+              "url": "https://www.aljazeera.com/news/2026/12/12/uk-downplays-chinas-claims-of-new-military-ties-what-that-means",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Trump shouted at Zelensky during phone call – Axios",
+              "summary": "US President Donald Trump shouted at Ukraine’s Vladimir Zelensky during their last phone call, Axios has reported Read Full Article at RT.com",
+              "source": "Rt-english.com",
+              "url": "https://rt-english.com/news/650063-trump-zelensky-putin-ukraine/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Airlines say data from over half a million customers has been compromised | CNN Business",
+              "summary": "Three European budget airlines say the data of hundreds of thousands of passengers has been compromised in data breaches, the latest in a rapidly growing list of cybersecurity incidents around the wor",
+              "source": "CNN",
+              "url": "https://www.cnn.com/2026/12/12/business/european-airlines-data-compromised",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "Selling on TikTok, $5 Meta Ads, and Industry News: Training budget left for 2026? Put it toward Soci",
+          "summary": ""
+        },
+        {
+          "topic": "180+ Social Media Holidays for 2027: Your Full Calendar (+ Post Ideas): Every 2027 social media holi",
+          "summary": ""
+        },
+        {
+          "topic": "AI social media assistant: What it does and how to choose one: Save time with an AI social media ass",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "24ea47ae",
       "date": "2026-12-12",
       "generated_at": "2026-12-12T23:20:13.991933+08:00",
@@ -2771,107 +2870,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "aa6b9a5d",
-      "date": "2026-11-12",
-      "generated_at": "2026-11-12T15:56:45.464107+08:00",
-      "headline": "今日 AI 新闻速览（49 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "Fidelity's Timmer Says Selloff Pushed Bitcoin Correlation With Stocks Higher",
-              "summary": "Fidelity's Jurrien Timmer says Bitcoin (BTC) correlation with the S&P 500 rose last week as other assets followed. A basket of stocks excluding artificial intelligence (AI) names went from 10% to 40% ",
-              "source": "Biztoc.com",
-              "url": "https://biztoc.com/x/5642acd3408c1a4b",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "️ Jacobo Ramón, Joan García, Spain dominates Wednesday's front pages",
-              "summary": "Spain’s national team training camp dominates the headlines this Wednesday, with the spotlight on several players making their mark. While Jacobo Ramón grabs the headlines for his breakthrough unde...",
-              "source": "Onefootball.com",
-              "url": "https://onefootball.com/en/news/jacobo-ramon-joan-garcia-spain-dominates-wednesdays-front-pages-43759531",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Michael Burry calls Nvidia 'heck of a trade' after Huang’s scandal sparks $430 bn selloff. Why is Big Short fame dismissing fears?",
-              "summary": "Michael Burry sees a near-term trading opportunity in Nvidia despite his broader concerns about AI valuations. The Big Short investor believes Jensen Huang's personal controversy will have limited bus",
-              "source": "The Times of India",
-              "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/michael-burry-calls-nvidia-heck-of-a-trade-after-huangs-scandal-sparks-430-bn-selloff-why-is-big-short-fame-dismissing-fears/articleshow/135729747.cms",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Japan Stocks Rise for Third Day as Nikkei Closes Above 61,000",
-              "summary": "Tokyo stocks extended their recovery on Wednesday, November 11th, with the Nikkei 225 closing at 61,248.59 points as of 3:30 p.m., up 789.01 points, or 1.31%, from Tuesday, marking a third consecutive",
-              "source": "Newsonjapan.com",
-              "url": "https://newsonjapan.com/article/151328.php",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Celestica: 3 Key Takeaways for Long-Term Investors",
-              "summary": "In its third-quarter 2026 financial results and investor day call, held on Oct. 27, 2026, Celestica (NYSE:CLS) announced that full-year 2027 revenue is projected to reach $40 billion behind accelerati",
-              "source": "Biztoc.com",
-              "url": "https://biztoc.com/x/cb5365418c61e973",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Congo’s Ebola cases surpass 11,000, government data show - NTV Kenya",
-              "summary": "The number of confirmed Ebola cases in Democratic Republic of Congo has surpassed 11,000,",
-              "source": "Ntvkenya.co.ke",
-              "url": "https://ntvkenya.co.ke/news/congos-ebola-cases-surpass-11000-government-data-show/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "AI deepfake legislation loophole could see predators escape harsher sentences",
-              "summary": "Legislation introduced to state parliament last month would see the creation of non-consensual sexually explicit media through artificial intelligence attract a maximum three-year sentence.",
-              "source": "ABC News (AU)",
-              "url": "https://www.abc.net.au/news/2026-11-11/victim-concerns-ai-deepfake-crackdown-loophole/107374620",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Do male finches change color?",
-              "summary": "Do Male Finches Change Color? Yes, male finches often do change color, though the extent and reasons vary significantly depending on the species, age, and breeding condition. These changes can range f",
-              "source": "Lifesciencesworld.com",
-              "url": "https://www.lifesciencesworld.com/do-male-finches-change-color/",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "⚡ Weekly Recap: SSHole Exploited, APT Root RCE, Robot Takeovers, 15K Hacked Sites, and More: A syste",
-          "summary": ""
-        },
-        {
-          "topic": "How Gen Digital built Norton Revamp’s AI-curated News Engine with Amazon Bedrock AgentCore Web Searc",
-          "summary": ""
-        },
-        {
-          "topic": "Arthur Hayes Sees Bitcoin Weakness Until Fed or Banks Expand Balance Sheets: BTC price prediction tu",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-12T23:20:13.991933+08:00",
+  "last_updated": "2026-12-13T22:07:09.635288+08:00",
   "total_days": 29
 }
