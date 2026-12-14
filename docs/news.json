@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "c2f50a33",
+      "date": "2026-12-14",
+      "generated_at": "2026-12-14T23:14:17.034382+08:00",
+      "headline": "今日 AI 新闻速览（50 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87",
+              "summary": "Lee Majors, who as \"The Six Million Dollar Man\" and \"The Fall Guy\" was among the biggest stars in television in the 1970s and 80s, has died.",
+              "source": "KGO-TV",
+              "url": "https://abc7news.com/post/lee-majors-star-million-dollar-man-fall-guy-dies-87/20157169/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Andrew Garfield Is Still Out Here Addressing Spider-Man Rumors RIGHT Before Doomsday",
+              "summary": "He just can't avoid these Spidey questions.",
+              "source": "CinemaBlend",
+              "url": "https://www.cinemablend.com/movies/andrew-garfield-still-addressing-spider-man-rumors-doomsday",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "AI Debt Crisis Handing SPACEX a $2 Trillion Monopoly",
+              "summary": "Everyone sees AI data-center financing drying up: junk bond spreads jumping, Nscale delaying, CoreWeave carrying $50 billion in debt, and even Meta struggling to borrow. The debt wall does not stop AI",
+              "source": "Next Big Future",
+              "url": "https://www.nextbigfuture.com/2026/12/ai-debt-crisis-handing-spacex-a-2-trillion-monopoly.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent",
+              "summary": "Vance declares the era of globalism over, urging US firms to share profits with workers amid rising discontent and AI concerns.",
+              "source": "BusinessLine",
+              "url": "https://www.thehindubusinessline.com/news/world/era-of-globalism-is-over-vance-tells-ceos-as-he-warns-of-rising-worker-discontent/article71811357.ece",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Standalone system gives an instant, objective assessment of Parkinson's",
+              "summary": "The sooner that a patient can be diagnosed with Parkinson’s disease, the sooner they can begin treatment that helps control the condition. Such diagnoses are relatively subjective, however, plus there",
+              "source": "New Atlas",
+              "url": "https://newatlas.com/medical-tech/prims-parkinsons-assessment-system/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "2-day NIT Jamshedpur conclave discusses industry-ready education",
+              "summary": "NIT Jamshedpur’s Industry-Academia Conclave 2026 ended with panels on industry-ready curricula and a national student model competition with 232 teams.",
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/city/ranchi/2-day-nit-jamshedpur-conclave-discusses-industry-ready-education/articleshow/136704027.cms",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "This Will Be Apple's Stock Price by the End of 2027, According to Wall Street (Hint: It May Shock You)",
+              "summary": "Apple (NASDAQ:AAPL) has put on quite the show in 2026. Shares are up 25% this year (as of Dec. 11), the best showing among its \"Magnificent Seven\" megacap peer group.\nWhile rivals are pouring massive ",
+              "source": "Biztoc.com",
+              "url": "https://biztoc.com/x/b44633027283f465",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "What is neuralese? Microsoft’s warning about AI-invented language",
+              "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
+              "source": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "500 Blog Posts To Learn About Nfts: Learn everything you need to know about Nfts via these 500 free ",
+          "summary": ""
+        },
+        {
+          "topic": "Selling on TikTok, $5 Meta Ads, and Industry News: Training budget left for 2026? Put it toward Soci",
+          "summary": ""
+        },
+        {
+          "topic": "180+ Social Media Holidays for 2027: Your Full Calendar (+ Post Ideas): Every 2027 social media holi",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "b47a6259",
       "date": "2026-12-13",
       "generated_at": "2026-12-13T22:07:09.635288+08:00",
@@ -2771,107 +2870,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "fb7da7ca",
-      "date": "2026-11-13",
-      "generated_at": "2026-11-13T15:35:31.415856+08:00",
-      "headline": "今日 AI 新闻速览（46 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "Chinese university bought advanced Nvidia chips despite US curbs",
-              "summary": "BEIJING: A Chinese university with close ties to the country's defence bodies recently bought advanced AI chips made by tech giant Nvidia, procurement notices show, despite stringent US controls.China",
-              "source": "CNA",
-              "url": "https://www.channelnewsasia.com/east-asia/china-northwestern-polytechnical-university-bought-nvidia-chips-6541951",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Today in Germany: A roundup of the latest news on Thursday",
-              "summary": "Tax plans for 2027 changed ahead of budget talks, Social Democrats call for stronger residence rights for working refugees, Allianz and Siemens post record profits and more news on Thursday, October 1",
-              "source": "The Local Germany",
-              "url": "https://www.thelocal.de/20261112/today-in-germany-a-roundup-of-the-latest-news-on-thursday-144",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "UK economy grows 0.7% in third quarter - ONS data shows",
-              "summary": "The UK economy grew 0.7% in the third quarter of 2026, faster than its 0.5% growth in the second quarter of the year, official figures showed today.",
-              "source": "RTE",
-              "url": "https://www.rte.ie/news/business/2026/1112/1598912-uk-economy-grows-0-7-in-third-quarter-ons-data-shows/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Data centre industry butts up against community challenges",
-              "summary": "The peak body for the data centre industry says community consultation remains a sticking point, as Quantum DC halts its Tungkillo project.",
-              "source": "ABC News (AU)",
-              "url": "https://www.abc.net.au/news/2026-11-12/data-centre-industry-butts-up-against-community-challenges/107379250",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "China's Ministry of State Security thrust into the spotlight by Nvidia CEO affair",
-              "summary": "China's Ministry of State Security is getting attention after news of Nvidia CEO Jensen Huang's affair with an alleged MSS spy.",
-              "source": "CNBC",
-              "url": "https://www.cnbc.com/2026/11/12/china-ministry-state-security-nvidia-ceo.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "National Security engages stakeholders to review strategy",
-              "summary": "The National Security Council Secretariat (NSCS) has held a stakeholders’ forum at Damongo as part of efforts to review the 2020 National Security Strategy (NSS) in response to emerging security threa",
-              "source": "Thechronicle.com.gh",
-              "url": "https://thechronicle.com.gh/national-security-engages-stakeholders-to-review-strategy/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Silicon Valley is 'a center for espionage,' former FBI agent warns after Nvidia spy scandal",
-              "summary": "Nvidia's investigation into the affair between CEO Jensen Huang and an alleged Chinese spy is highlighting the risk of espionage to Silicon Valley firms that are developing cutting-edge technology, pa",
-              "source": "Biztoc.com",
-              "url": "https://biztoc.com/x/b9c66d9ed37cdd9b",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "What is ASEAN and why does the bloc matter?",
-              "summary": "ASEAN grapples with Myanmar turmoil, regional rivalries, and shared challenges as nations prepare for Manila’s summit and a possible US-ASEAN outreach amid China tensions",
-              "source": "BusinessLine",
-              "url": "https://www.thehindubusinessline.com/news/what-is-asean-and-why-does-the-bloc-matter/article71692602.ece",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "I Accidentally Became a Millionaire: Article URL: https://lyra.horse/blog/2026/11/disinformation-mac",
-          "summary": ""
-        },
-        {
-          "topic": "⚡ Weekly Recap: SSHole Exploited, APT Root RCE, Robot Takeovers, 15K Hacked Sites, and More: A syste",
-          "summary": ""
-        },
-        {
-          "topic": "How Gen Digital built Norton Revamp’s AI-curated News Engine with Amazon Bedrock AgentCore Web Searc",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-13T22:07:09.635288+08:00",
+  "last_updated": "2026-12-14T23:14:17.034382+08:00",
   "total_days": 29
 }
