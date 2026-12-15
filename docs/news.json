@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "ab3b73ee",
+      "date": "2026-12-16",
+      "generated_at": "2026-12-16T03:59:29.360648+08:00",
+      "headline": "今日 AI 新闻速览（49 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "Striking Findings From 2026",
+              "summary": "From AI-written webpages and Democratic midterm wins to prediction markets and gas price worries, here’s a look back at 2026 through 15 of Pew Research Center’s most striking findings.",
+              "source": "Pew Research Center",
+              "url": "https://www.pewresearch.org/short-reads/2026/12/14/striking-findings-from-2026/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
+              "summary": "Overlooked shares of Ingersoll Rand could provide steady returns to an otherwise volatile market",
+              "source": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "CDS RUSI Lecture: Establishing reality and offering hope",
+              "summary": "Full text from the annual lecture given by the Chief of the Defence Staff, Air Chief Marshal Sir Richard Knighton at the Royal United Services Institute in 2026.",
+              "source": "Www.gov.uk",
+              "url": "https://www.gov.uk/government/speeches/cds-rusi-lecture-establishing-reality-and-offering-hope",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Departing UN Chief: Deepening Division of Major Powers Is the Greatest Obstacle to Peace",
+              "summary": "Antonio Guterres, now 77, has faced criticism for the U.N.'s powerlessness to end the wars in Gaza, Ukraine and Iran and for not taking risks.",
+              "source": "Military.com",
+              "url": "https://www.military.com/departing-un-chief-deepening-division-of-major-powers-is-the-greatest-obstacle-to-peace",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "After seeing blind lecturer fall, Israeli students develop AI-powered cane",
+              "summary": "Inspired by a blind lecturer, Jerusalem College of Technology students develop an AI-powered smart cane, winning first prize at a 48-hour hackathon.",
+              "source": "Israelnationalnews.com",
+              "url": "https://www.israelnationalnews.com/news/438657",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "College coaches object to buyout limits in revised PCSA",
+              "summary": "This one was expected.",
+              "source": "NBCSports.com",
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/college-coaches-object-to-buyout-limits-in-revised-pcsa",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Elastic’s SPARK program bets AI will push security partners up the value chain",
+              "summary": "In tech news, everyone loves the shiny new toys, and changes to partner programs rarely make headlines, but they are among the most reliable signals of where a vendor expects its growth to come from. ",
+              "source": "SiliconANGLE News",
+              "url": "https://siliconangle.com/2026/12/14/elastics-spark-program-bets-ai-will-push-security-partners-up-the-value-chain/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Anthropic’s Dario Amodei warns of ‘snowball effect’ in AI advancing beyond human control",
+              "summary": "The tech brainiac sounded off in a 60 Minutes interview aired on Sunday, where he returned to his familiar drumbeat of cautioning about AI’s potential to wreak havoc on society.",
+              "source": "New York Post",
+              "url": "https://nypost.com/2026/12/14/business/anthropics-dario-amodei-warns-of-ai-snowball-effect/",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "Stack Overflow’s boss insists it isn’t dying: Today, I’m talking with Stack Overflow CEO Prashanth C",
+          "summary": ""
+        },
+        {
+          "topic": "Social business intelligence: What it is and how to build a program: Social business intelligence tu",
+          "summary": ""
+        },
+        {
+          "topic": "painspotter-mcp added to PyPI: PainSpotter MCP Server — query business opportunities and blog analys",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "c2f50a33",
       "date": "2026-12-14",
       "generated_at": "2026-12-14T23:14:17.034382+08:00",
@@ -2672,206 +2771,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "7e98ca85",
-      "date": "2026-11-15",
-      "generated_at": "2026-11-15T15:31:43.050513+08:00",
-      "headline": "今日 AI 新闻速览（50 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "Asador Etxebarri claims culinary crown",
-              "summary": "Asador Etxebarri’s rise to the top of The World’s 50 Best Restaurants is a powerful reminder of the value of quiet mastery. The rankings announced in Lima, together with the discussions at 50 Best Tal",
-              "source": "Hurriyet Daily News",
-              "url": "https://www.hurriyetdailynews.com/asador-etxebarri-claims-culinary-crown-229393",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Grounds for concern are growing in the jumps game. Patience is required... and Mullins' comments helped absolutely nobody",
-              "summary": "You know when a co-commentator says about a striker connecting with a ridiculous volley in football so cleanly that the ball goes straight at the goalkeeper",
-              "source": "Dailymail.com",
-              "url": "https://www.dailymail.com/sport/racing/article-16290863/Grounds-concern-growing-jumps-game-Patience-required-Mullins-comments-helped-absolutely-nobody.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Do monkeys nod their head?",
-              "summary": "Do Monkeys Nod Their Head? Unveiling Primate Communication The answer is a nuanced yes. While not universally observed across all monkey species, some monkeys do exhibit head nodding behavior, often a",
-              "source": "Lifesciencesworld.com",
-              "url": "https://www.lifesciencesworld.com/do-monkeys-nod-their-head/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "How many eggs do you feed a fox?",
-              "summary": "How Many Eggs Do You Feed A Fox? Feeding a fox exclusively on eggs is not recommended as a sole diet, but as an occasional treat or supplement, 1-2 eggs per week for an adult fox would be an appropria",
-              "source": "Lifesciencesworld.com",
-              "url": "https://www.lifesciencesworld.com/how-many-eggs-do-you-feed-a-fox/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "perforatedai 4.0.2",
-              "summary": "Official package for the artificial dendrite library for PyTorch, Perforated AI",
-              "source": "Pypi.org",
-              "url": "https://pypi.org/project/perforatedai/4.0.2/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "How long can fish eggs live out of water?",
-              "summary": "How Long Can Fish Eggs Live Out of Water? Fish eggs have a surprisingly limited lifespan out of water; the time they can survive depends heavily on species and environmental conditions, but most can o",
-              "source": "Lifesciencesworld.com",
-              "url": "https://www.lifesciencesworld.com/how-long-can-fish-eggs-live-out-of-water/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Companies love a ‘rockstar’ CEO. Until they depend on one",
-              "summary": "Jensen Huang’s exit tests Nvidia’s succession planning and governance, and offers lessons for companies that elevate their CEOs to rockstar status.",
-              "source": "CNBC",
-              "url": "https://www.cnbc.com/2026/11/14/nvidia-jensen-huang-ceo-succession-risk.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Dr Samuel Farohunbi: The Nigerian AI Educator Building Technology for Jobs, Creators and the Next Generation of Innovators",
-              "summary": "Dr Samuel Farohunbi, a Nigerian AI educator, is building technology platforms like Freebyz and Payhankey to create jobs and opportunities for creators.\n\nRead More: https://punchng.com/dr-samuel-farohu",
-              "source": "The Punch",
-              "url": "https://punchng.com/dr-samuel-farohunbi-the-nigerian-ai-educator-building-technology-for-jobs-creators-and-the-next-generation-of-innovators/",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "Popular Idol's Dating Confirmation With Another Male Star Becomes A Hot Topic: The relationship \"con",
-          "summary": ""
-        },
-        {
-          "topic": "Social media discoverability: How to get found on every platform: Your posts deserve an audience. He",
-          "summary": ""
-        },
-        {
-          "topic": "What Are the Odds? Thomas Massie’s Far-Left Buddy Reportedly Sold His Nvidia Stock at the Perfect Ti",
-          "summary": ""
-        }
-      ]
-    },
-    {
-      "id": "98acfe2f",
-      "date": "2026-11-14",
-      "generated_at": "2026-11-14T15:19:53.432109+08:00",
-      "headline": "今日 AI 新闻速览（50 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "Who is Santosh Janardhan? What's ahead for Meta after departure of long-time infrastructure head in 2027?",
-              "summary": "Santosh Janardhan, Meta Platform's long-time head of infrastructure and co-head of engineering, will leave the tech giant in early 2027. Current vice president of infrastructure Dave Brown will suceed",
-              "source": "Livemint",
-              "url": "https://www.livemint.com/companies/people/meta-long-time-head-infrastructure-engineering-santosh-janardhan-departure-2027-whats-ahead-tech-ai-data-mark-zuckerberg-11794548893409.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "☀️ Conceiçao's gesture, talent for Napoli, Inter renewals: morning news",
-              "summary": "With the national team's first fixture out of the way, it is another day packed with news and talking points for Serie A's big clubs as they navigate the international break, contract renewals and the",
-              "source": "Onefootball.com",
-              "url": "https://onefootball.com/en/news/conceicaos-gesture-talent-for-napoli-inter-renewals-morning-news-43769760",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Five things to know about APEC as Trump, Putin and Xi set to attend summit",
-              "summary": "Founded as an informal 12-member dialogue effort in 1989 in the Australian capital Canberra, it has become the region's premier economic forum to foster ties on advancing growth, trade and investment",
-              "source": "Business Standard",
-              "url": "https://www.business-standard.com/world-news/five-things-to-know-about-apec-as-trump-putin-and-xi-set-to-attend-summit-126111300624_1.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "From Nvidia’s plunge to a life policy record: 5 figures investors are watching",
-              "summary": "After US and Asian stocks across the artificial intelligence supply chain tumbled in the wake of last week’s US midterm elections, this week’s headlines zoomed in on US chip giant Nvidia and the event",
-              "source": "Biztoc.com",
-              "url": "https://biztoc.com/x/0215e30db3bc7e7d",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Disney and Adobe team up to build a new AI",
-              "summary": "Disney and Adobe have entered into a multi-year agreement to co-develop new artificial intelligence (AI) models. The primary goal of this partnership is to deploy these AI technological tools across D",
-              "source": "Gossiplankanews.com",
-              "url": "https://english.gossiplankanews.com/2026/11/disney-and-adobe-team-up-to-build-new-ai.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "A Black Friday bargain is no saving if you’re still paying for it in January",
-              "summary": "Between convincing online scams and the temptation to spread payments, shoppers need to look beyond the advertised discount.",
-              "source": "TheJournal.ie",
-              "url": "https://www.thejournal.ie/readme/black-friday-2026-7223674-Nov2026/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Tesla-SpaceX Merger: Musk eyes December deal announcement",
-              "summary": "Elon Musk's Tesla and SpaceX are reportedly making progress on merger discussions, with an announcement possible as early as December. The proposed combination could become one of the largest corporat",
-              "source": "Economictimes.com",
-              "url": "https://m.economictimes.com/markets/us-stocks/news/tesla-spacex-merger-musk-eyes-december-deal-announcement/tesla-spacex-merger-could-be-announced-in-december/slideshow/135793745.cms",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Show HN: Zero-axiom Lean 4 proof of Yang–Mills R^4 defect via Peano arithmetic",
-              "summary": "Zero-axiom Lean 4 formal proof (RoundSquare.lean, 74 print axioms checks) of the Yang–Mills Mass Gap Incompatibility Theorem on pure non-compact R^4 &amp; automatic spectral gap on the compact cons...",
-              "source": "Github.com",
-              "url": "https://github.com/Dr-Logvinovich/round-square",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "What Are the Odds? Thomas Massie’s Far-Left Buddy Reportedly Sold His Nvidia Stock at the Perfect Ti",
-          "summary": ""
-        },
-        {
-          "topic": "I Accidentally Became a Millionaire: Article URL: https://lyra.horse/blog/2026/11/disinformation-mac",
-          "summary": ""
-        },
-        {
-          "topic": "⚡ Weekly Recap: SSHole Exploited, APT Root RCE, Robot Takeovers, 15K Hacked Sites, and More: A syste",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-14T23:14:17.034382+08:00",
-  "total_days": 29
+  "last_updated": "2026-12-16T03:59:29.360648+08:00",
+  "total_days": 28
 }
