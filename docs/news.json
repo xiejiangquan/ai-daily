@@ -1,82 +1,82 @@
 {
   "days": [
     {
-      "id": "ab3b73ee",
+      "id": "9aa8512c",
       "date": "2026-12-16",
-      "generated_at": "2026-12-16T03:59:29.360648+08:00",
-      "headline": "今日 AI 新闻速览（49 条）",
+      "generated_at": "2026-12-16T20:03:46.618579+08:00",
+      "headline": "今日 AI 新闻速览（50 条）",
       "sections": [
         {
           "title": "今日要闻",
           "items": [
             {
-              "title": "Striking Findings From 2026",
-              "summary": "From AI-written webpages and Democratic midterm wins to prediction markets and gas price worries, here’s a look back at 2026 through 15 of Pew Research Center’s most striking findings.",
-              "source": "Pew Research Center",
-              "url": "https://www.pewresearch.org/short-reads/2026/12/14/striking-findings-from-2026/",
+              "title": "Games are worth fighting for. Let's figure out the path forward | Year in Review",
+              "summary": "For more than four years, Always Supporting the Games Community (ASGC), which I founded and lead alongside thousands of volunteers, has assisted 5,500 people in finding employment through its suite of",
+              "source": "GamesIndustry.biz",
+              "url": "https://www.gamesindustry.biz/games-are-worth-fighting-for-lets-figure-out-the-path-forward-year-in-review",
               "tags": [
                 "AI"
               ]
             },
             {
-              "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
-              "summary": "Overlooked shares of Ingersoll Rand could provide steady returns to an otherwise volatile market",
+              "title": "New York City’s 10 Largest Office Leases of 2026",
+              "summary": "New York City in 2026 hosted leases that would make the last few years hang their heads in shame. Two of those deals — American Express at Silverstein Properties’ 2 World Trade Center and Citadel’s co",
+              "source": "Commercial Observer",
+              "url": "https://commercialobserver.com/2026/12/new-york-city-10-largest-office-leases-2026/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Why Responsible AI Skills Matter in Every Career",
+              "summary": "Using AI responsibly becomes easier when you understand the foundations of AI. Start building responsible AI skills by learning how to verify AI outputs, protect sensitive information, and keep people",
+              "source": "Cisco.com",
+              "url": "https://blogs.cisco.com/learning/why-responsible-ai-skills-matter-in-every-career",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
+              "summary": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
               "source": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
+              "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
               "tags": [
                 "AI"
               ]
             },
             {
-              "title": "CDS RUSI Lecture: Establishing reality and offering hope",
-              "summary": "Full text from the annual lecture given by the Chief of the Defence Staff, Air Chief Marshal Sir Richard Knighton at the Royal United Services Institute in 2026.",
-              "source": "Www.gov.uk",
-              "url": "https://www.gov.uk/government/speeches/cds-rusi-lecture-establishing-reality-and-offering-hope",
+              "title": "The hardest part of autonomous driving might be managing humans",
+              "summary": "What a 53-minute Waymo ride reveals",
+              "source": "Fortune",
+              "url": "https://fortune.com/2026/12/15/waymo-ride-autonomous-driving-human-oversight-ai-management/",
               "tags": [
                 "AI"
               ]
             },
             {
-              "title": "Departing UN Chief: Deepening Division of Major Powers Is the Greatest Obstacle to Peace",
-              "summary": "Antonio Guterres, now 77, has faced criticism for the U.N.'s powerlessness to end the wars in Gaza, Ukraine and Iran and for not taking risks.",
-              "source": "Military.com",
-              "url": "https://www.military.com/departing-un-chief-deepening-division-of-major-powers-is-the-greatest-obstacle-to-peace",
+              "title": "On the new industrial revolution, with math-related remarks",
+              "summary": "It is argued that the advent of Large Language Models should be called an industrial revolution, whose consequences on society at large are massive, and not all desirable. Modest consequences bearing ",
+              "source": "Proofsandprompts.com",
+              "url": "https://proofsandprompts.com/2026/12/15/on-the-new-industrial-revolution-with-math-related-remarks/",
               "tags": [
                 "AI"
               ]
             },
             {
-              "title": "After seeing blind lecturer fall, Israeli students develop AI-powered cane",
-              "summary": "Inspired by a blind lecturer, Jerusalem College of Technology students develop an AI-powered smart cane, winning first prize at a 48-hour hackathon.",
-              "source": "Israelnationalnews.com",
-              "url": "https://www.israelnationalnews.com/news/438657",
+              "title": "Looking for the Formula to Stop an Apocalypse",
+              "summary": "\"Mike Winer and his colleagues are trying to build a mathematical safeguard to keep A.I. under human control. They fear they are running out of time.\"",
+              "source": "Longreads.com",
+              "url": "https://longreads.com/2026/12/15/ai-mathematics-equation-apocalypse/",
               "tags": [
                 "AI"
               ]
             },
             {
-              "title": "College coaches object to buyout limits in revised PCSA",
-              "summary": "This one was expected.",
-              "source": "NBCSports.com",
-              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/college-coaches-object-to-buyout-limits-in-revised-pcsa",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Elastic’s SPARK program bets AI will push security partners up the value chain",
-              "summary": "In tech news, everyone loves the shiny new toys, and changes to partner programs rarely make headlines, but they are among the most reliable signals of where a vendor expects its growth to come from. ",
-              "source": "SiliconANGLE News",
-              "url": "https://siliconangle.com/2026/12/14/elastics-spark-program-bets-ai-will-push-security-partners-up-the-value-chain/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Anthropic’s Dario Amodei warns of ‘snowball effect’ in AI advancing beyond human control",
-              "summary": "The tech brainiac sounded off in a 60 Minutes interview aired on Sunday, where he returned to his familiar drumbeat of cautioning about AI’s potential to wreak havoc on society.",
-              "source": "New York Post",
-              "url": "https://nypost.com/2026/12/14/business/anthropics-dario-amodei-warns-of-ai-snowball-effect/",
+              "title": "What Makes Cities Work",
+              "summary": "Urban centers thrive on a combination of planning and chaos, realness and artifice.",
+              "source": "The Atlantic",
+              "url": "https://www.theatlantic.com/books/2026/12/paul-goldberger-what-makes-cities-work-book-review/689776/?utm_source=feed",
               "tags": [
                 "AI"
               ]
@@ -2773,6 +2773,6 @@
       ]
     }
   ],
-  "last_updated": "2026-12-16T03:59:29.360648+08:00",
+  "last_updated": "2026-12-16T20:03:46.618579+08:00",
   "total_days": 28
 }
