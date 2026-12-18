@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "b40acd9a",
+      "date": "2026-12-18",
+      "generated_at": "2026-12-18T14:13:24.468936+08:00",
+      "headline": "今日 AI 新闻速览（50 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "OpenAI faces resistance from banks in bid for additional credit, sources say",
+              "summary": "OpenAI is facing resistance from some banks as it seeks additional credit ahead of a planned initial public offering, two people familiar with the matter said. OpenAI has approached banks in recent we",
+              "source": "Jamaica Gleaner",
+              "url": "http://jamaica-gleaner.com/article/business/20261217/openai-faces-resistance-banks-bid-additional-credit-sources-say",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "What happens if you put too much sugar in a hummingbird feeder?",
+              "summary": "What Happens If You Put Too Much Sugar in a Hummingbird Feeder? Putting too much sugar in a hummingbird feeder creates a solution that is not only unpalatable to hummingbirds but can also be harmful, ",
+              "source": "Lifesciencesworld.com",
+              "url": "https://www.lifesciencesworld.com/what-happens-if-you-put-too-much-sugar-in-a-hummingbird-feeder/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "BHP Shares Hold Steady As Miners Claw Back Losses While Bank Rout Drags Australia's ASX 200 To Fourth Loss",
+              "summary": "BHP shares fell 0.3% to A$55.43 as miners recovered from earlier losses, while bank stocks pushed the ASX 200 to its fourth consecutive decline.",
+              "source": "Ibtimes.com.au",
+              "url": "https://www.ibtimes.com.au/bhp-shares-miners-recover-asx-200-falls-1880766",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "China hails US ties after G20 talks, despite tensions",
+              "summary": "“China-US relations have made significant progress,” says China’s Foreign Minister Wang Yi after Xi Jinping and Donald Trump met at the G20 summit.",
+              "source": "CNA",
+              "url": "https://www.channelnewsasia.com/east-asia/china-hails-us-ties-after-g20-talks-6722426",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "The Cyber Kill Chain at Machine Speed: AI as the Weapon, Shield, and Target",
+              "summary": "Abstract The speed and scale of digital attack vectors are increasing at a thunderous rate, and neither governments nor enterprises are prepared. AI is what distinguishes this new era, because it has ",
+              "source": "Smallwarsjournal.com",
+              "url": "https://smallwarsjournal.com/2026/12/17/cyber-kill-chain-machine-speed-ai/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Tesla Seeks California’s Blessing to Test Driverless Cars",
+              "summary": "Tesla Inc. is seeking approval to begin testing driverless vehicles in California, a key step in the carmaker’s effort to become a dominant robotaxi provider nationwide. The company last month applied",
+              "source": "Insurance Journal",
+              "url": "https://www.insurancejournal.com/news/west/2026/12/17/896185.htm",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Google rolls out Gemini Titanium as AI-driven cyber threats raise security concerns",
+              "summary": "Google has rolled out Gemini Titanium, a specialised artificial intelligence model for cybersecurity, as concerns grow over the potential use of advanced AI tools to automate cyberattacks and exploit ",
+              "source": "Economictimes.com",
+              "url": "https://m.economictimes.com/tech/artificial-intelligence/google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns/articleshow/136810957.cms",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Ireland’s exposure to AI bubble bust ‘considerable and unique’, ESRI says",
+              "summary": "Consequences of investment boom unravelling could be painful, think tank says",
+              "source": "The Irish Times",
+              "url": "https://www.irishtimes.com/business/2026/12/17/irelands-exposure-to-ai-bubble-bust-considerable-and-unique-esri-says/",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "Stack Overflow’s boss insists it isn’t dying: Today, I’m talking with Stack Overflow CEO Prashanth C",
+          "summary": ""
+        },
+        {
+          "topic": "Social business intelligence: What it is and how to build a program: Social business intelligence tu",
+          "summary": ""
+        },
+        {
+          "topic": "painspotter-mcp added to PyPI: PainSpotter MCP Server — query business opportunities and blog analys",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "692ec4a5",
       "date": "2026-12-17",
       "generated_at": "2026-12-17T14:51:49.128745+08:00",
@@ -2672,107 +2771,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "c07b5376",
-      "date": "2026-11-17",
-      "generated_at": "2026-11-17T16:47:39.816850+08:00",
-      "headline": "今日 AI 新闻速览（49 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "The 9 at 9: Monday",
-              "summary": "Weather warnings for seven counties, Parnell Square attacker to be sentenced, and a new AI flood warning system.",
-              "source": "TheJournal.ie",
-              "url": "https://www.thejournal.ie/the-9-at-9-monday-114-7227428-Nov2026/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Jio vs Airtel vs Vi - which telecom operator had the fewest spam call complaints? What TRAI data says",
-              "summary": "TRAI reported that telecom operators’ AI systems flagged 19.9 billion calls and SMSes as suspected spam in July–September 2026. The regulator received 1.529 million complaints, took enforcement action",
-              "source": "Livemint",
-              "url": "https://www.livemint.com/companies/news/jio-vs-airtel-vs-vi-which-telecom-operator-had-the-fewest-spam-call-complaints-what-trai-data-says-11794817731741.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Apple Health AI Study: How OpenEvidence Supports Medical Research - Techgenyz",
-              "summary": "Apple Health AI Study with OpenEvidence examines medical AI trust, health data privacy and reliability, with enrolment open to US users.",
-              "source": "Techgenyz.com",
-              "url": "https://techgenyz.com/apple-health-ai-study-privacy-us-india/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "A lesson from l'affaire Huang: Family firms must consider private conduct as business risk",
-              "summary": "For Indian business families, the takeaway from the Nvidia crisis is clear. Keeping private lives out of the boardroom is not prudishness but risk management. Without clear guardrails governing person",
-              "source": "Livemint",
-              "url": "https://www.livemint.com/opinion/online-views/a-lesson-from-laffaire-huang-family-firms-private-conduct-is-business-risk-11794732518725.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "The S&P 500 Looks Cheaper Than It Has in Over 3 Years, but There’s a Catch",
-              "summary": "Despite some bumps in the road, the last three years have been fantastic for stock investors. The S&P 500 (SNPINDEX:^GSPC) index is up about 80% since the start of November 2023, fueled by the big tec",
-              "source": "Biztoc.com",
-              "url": "https://biztoc.com/x/44b85a5553511cc5",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Boris Vujčić: Risks and resilience in the euro area financial system",
-              "summary": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purch",
-              "source": "Europa.eu",
-              "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261116~db374b56ab.en.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "IBM invests $3 bn yearly in India, plans $10 bn global quantum push: CEO",
-              "summary": "IBM spends about USD 3 billion annually in India and plans to invest USD 10 billion globally in quantum computing over the next five years, Chairman and Chief Executive Arvind Krishna said, underlinin",
-              "source": "Business Standard",
-              "url": "https://www.business-standard.com/companies/news/ibm-invests-3-bn-yearly-in-india-plans-10-bn-global-quantum-push-ceo-126111601056_1.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Stocks decline in Asia as concerns over the Nvidia fallout persist",
-              "summary": "Asian shares have mostly declined as investors’ worries over the future of the artificial intelligence trade extend into another week following Nvidia’s fallout.",
-              "source": "KSAT San Antonio",
-              "url": "https://www.ksat.com/business/2026/11/16/stocks-decline-in-asia-as-concerns-over-the-nvidia-fallout-persist/",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "Corporate reputation management: A guide for modern teams: Your company's reputation is being shaped",
-          "summary": ""
-        },
-        {
-          "topic": "Popular Idol's Dating Confirmation With Another Male Star Becomes A Hot Topic: The relationship \"con",
-          "summary": ""
-        },
-        {
-          "topic": "Social media discoverability: How to get found on every platform: Your posts deserve an audience. He",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-17T14:51:49.128745+08:00",
+  "last_updated": "2026-12-18T14:13:24.468936+08:00",
   "total_days": 28
 }
