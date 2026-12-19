@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "bcaf861b",
+      "date": "2026-12-19",
+      "generated_at": "2026-12-19T13:54:52.834266+08:00",
+      "headline": "今日 AI 新闻速览（48 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "Ingenious Stanford student reveals contents of Epstein's shredded files after discovering new way to piece them together that has left FBI red faced",
+              "summary": "One particularly revealing discovery demonstrated the precision required in the 20-year-old's method.",
+              "source": "Dailymail.com",
+              "url": "https://www.dailymail.com/news/article-16378683/Stanford-student-reveals-contents-Epsteins-shredded-files.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Defence HQ Conclave: India needs whole-of-nation approach to tackle emerging security challenges, says Lt Gen Gurmit Singh",
+              "summary": "India needs to adopt a whole-of-nation approach to address emerging national security challenges, with closer coordination between the armed forces,",
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/defence/news/defence-hq-conclave-india-needs-whole-of-nation-approach-to-tackle-emerging-security-challenges-says-lt-gen-gurmit-singh/articleshow/136840834.cms",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Recursive Self-Improvement and the Pace of AI Progress Anthropic",
+              "summary": "An economic model of recursive self-improvement, used to interpret the recent acceleration in AI and explore how far capabilities could advance by 2028.",
+              "source": "Anthropic.com",
+              "url": "https://www.anthropic.com/research/working-papers/2026-04",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Samsung says KV cache demand could rise 150% a year",
+              "summary": "Samsung Electronics expects demand for key-value (KV) cache capacity to rise 150% annually as artificial intelligence (AI) inference workloads become more complex, creating new opportunities for low-p",
+              "source": "Digitimes",
+              "url": "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Spacex Wins by Nearly Monopolizing Latest and Greatest Chips – China Loses",
+              "summary": "A popular video argues that AI has become a commodity, that Chinese labs have driven token prices below what US hyperscalers need, and that AI inference is now an energy arbitrage play won by whoever ",
+              "source": "Next Big Future",
+              "url": "https://www.nextbigfuture.com/2026/12/spacex-wins-by-nearly-monopolizing-latest-and-greatest-chips-china-loses.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "James Patterson studied English at Manhattan University and graduated in 1969; 57 years later, the bestselling author has pledged the largest gift in its history, $50 million to expand scholarships and education",
+              "summary": "James Patterson has pledged $50 million to Manhattan University, his alma mater, to fund scholarships and academic initiatives. The gift will launch nursing education, strengthen engineering, expand h",
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/world/us/james-patterson-studied-english-at-manhattan-university-and-graduated-in-1969-57-years-later-the-bestselling-author-has-pledged-the-largest-gift-in-its-history-50-million-to-expand-scholarships-and-education/articleshow/136797823.cms",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "How many baby swallows survive?",
+              "summary": "How Many Baby Swallows Survive To Fledge? The survival rate of baby swallows is surprisingly low; on average, only 30-60% of nestlings successfully fledge, highlighting the perilous journey from egg t",
+              "source": "Lifesciencesworld.com",
+              "url": "https://www.lifesciencesworld.com/how-many-baby-swallows-survive/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "What are 3 benefits of having a bird house?",
+              "summary": "What are 3 Benefits of Having a Bird House? A Bird Lover’s Guide Discover how a simple bird house can enrich your garden and contribute to a thriving ecosystem. Bird houses offer nesting sites, natura",
+              "source": "Lifesciencesworld.com",
+              "url": "https://www.lifesciencesworld.com/what-are-3-benefits-of-having-a-bird-house/",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "Google Now Shows Only 3 Search Pages Unless You Sign In: When you get to page 4, you have to “verify",
+          "summary": ""
+        },
+        {
+          "topic": "NoxInfluencer: The All-in-One AI-Powered Influencer Marketing Platform - NoxInfluencer: I. Brand Int",
+          "summary": ""
+        },
+        {
+          "topic": "The role of unique data and proprietary research in AEO: Companies publish research to enhance their",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "b40acd9a",
       "date": "2026-12-18",
       "generated_at": "2026-12-18T14:13:24.468936+08:00",
@@ -2672,107 +2771,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "b8f80306",
-      "date": "2026-11-18",
-      "generated_at": "2026-11-18T16:11:43.113489+08:00",
-      "headline": "今日 AI 新闻速览（50 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": " German celebrations, UEFA has a contender: 5️⃣ stories for Tuesday",
-              "summary": "Football news this Tuesday, November 17, 2026, opens with political demands for Spain to host the 2030 World Cup final, the end of Luis Rubiales’ ban, a dazzling display by Jürgen Klopp’s Germany...",
-              "source": "Onefootball.com",
-              "url": "https://onefootball.com/en/news/german-celebrations-uefa-has-a-contender-5-stories-for-tuesday-43788593",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Instagram steps up AI checks to curb violent, suggestive content in India",
-              "summary": "The changes apply to posts suggested from accounts users do not follow; Meta said user reports on recommended content have fallen by half over the past year",
-              "source": "Business Standard",
-              "url": "https://www.business-standard.com/technology/tech-news/instagram-meta-india-ai-updates-sexual-sensitive-violent-content-updates-126111700517_1.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Know Nvidia: How ‘Next Version’ became Jensen Huang’s AI giant and what does green colour of chipmaker’s logo signify",
-              "summary": "Nvidia’s name combines the founders’ file label NV, meaning next version, with invidia, Latin for envy. The company nearly went bankrupt after its first chip failed, but a $5 million payment from Sega",
-              "source": "Livemint",
-              "url": "https://www.livemint.com/companies/know-nvidia-how-next-version-became-jensen-huang-s-ai-giant-and-what-does-green-colour-of-chipmaker-s-logo-signify-11794902356944.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "EY India opens registrations for sixth Board Effectiveness programme with focus on AI, cybersecurity",
-              "summary": "EY India will commence its Executive Program on Board Effectiveness for directors and senior executives on November 19, 2026. The program is designed to enhance governance capabilities and strategic c",
-              "source": "The Times of India",
-              "url": "https://timesofindia.indiatimes.com/technology/tech-news/ey-india-opens-registrations-for-sixth-board-effectiveness-programme-with-focus-on-ai-cybersecurity/articleshow/135916802.cms",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "5 Common human foods that are also great for your pet labrador",
-              "summary": "Labradors can thrive on common human foods like chicken, carrots, and Greek yogurt. These nutritious options promote muscular strength and facilitate digestion while enhancing nutrient absorption. Add",
-              "source": "The Times of India",
-              "url": "https://timesofindia.indiatimes.com/etimes/animals/5-common-human-foods-that-are-also-great-for-your-pet-labrador/articleshow/135916529.cms",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Tata Steel seeks UK market support, Dutch green funds amid Chinese excessive supply: Narendran",
-              "summary": "Tata Steel is seeking UK government intervention to address excess steel inventories and negotiating Dutch state funding for its green transition as Chinese oversupply, geopolitical conflicts and trad",
-              "source": "Economictimes.com",
-              "url": "https://m.economictimes.com/industry/indl-goods/svs/steel/tata-steel-seeks-uk-market-support-dutch-green-funds-amid-chinese-excessive-supply-narendran/articleshow/135916299.cms",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "With $5M in funding, Pretxt launches runtime oversight layer to supervise AI agents in real time",
-              "summary": "Artificial intelligence supervision pioneer Pretxt AI is launching with $5 million in seed funding today as it tries to contain the very real risk of unleashing autonomous agents in production environ",
-              "source": "SiliconANGLE News",
-              "url": "https://siliconangle.com/2026/11/17/with-5m-in-funding-pretxt-launches-runtime-oversight-layer-to-supervise-ai-agents-in-real-time/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "AI investments must deliver profits to avoid Bubble, Baidu CEO warns",
-              "summary": "Robin Li, the chairperson of Baidu, expressed his worries about a potential bubble forming in the AI sector. He pointed out that substantial investments have not yet translated into notable profit gro",
-              "source": "The Times of India",
-              "url": "https://timesofindia.indiatimes.com/world/china/ai-investments-must-deliver-profits-to-avoid-bubble-baidu-ceo-warns/articleshow/135914636.cms",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "5 Brokerage Features We’re Excited for in 2027 (And 2 Things We Could Do Without): Brokerages are vy",
-          "summary": ""
-        },
-        {
-          "topic": "⚡ Weekly Recap: N-able 0-Days, Windows 0-Days, Chrome 0-Days, Fridge 0-Days, and More Bad Days: A de",
-          "summary": ""
-        },
-        {
-          "topic": "Corporate reputation management: A guide for modern teams: Your company's reputation is being shaped",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-18T14:13:24.468936+08:00",
+  "last_updated": "2026-12-19T13:54:52.834266+08:00",
   "total_days": 28
 }
