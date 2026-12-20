@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "dbb298a5",
+      "date": "2026-12-20",
+      "generated_at": "2026-12-20T13:53:34.352751+08:00",
+      "headline": "今日 AI 新闻速览（50 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "semantic-search-cli added to PyPI",
+              "summary": "Local semantic document search from the command line",
+              "source": "Pypi.org",
+              "url": "https://pypi.org/project/semantic-search-cli/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Notes From Atop the AI Summit (Idle Words)",
+              "summary": "??????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+              "source": "Idlewords.com",
+              "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "The AI Interface Mess, by Paul Ford",
+              "summary": "And it just kept going from there. The big LLM companies?OpenAI, Anthropic, and also Google?offer desktop apps, and I switch between them in order to better?",
+              "source": "Ftrain.com",
+              "url": "https://ftrain.com/aboard-the-ai-interface-mess",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy",
+              "summary": "As Nvidia now confronts a growing scandal over China’s access to its technology, the company’s fortunes have implications for 401(k) accounts nationwide and the American economy itself",
+              "source": "Abcnews.com",
+              "url": "https://abcnews.com/US/wireStory/nvidia-matter-pillar-ai-industry-wall-street-us-139056207",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Best Anime Movies to Watch in 2027",
+              "summary": "If you are building a watchlist for the year ahead, the best anime movies deserve a prime spot on it, because few […]\nThe post Best Anime Movies to Watch in 2027 appeared first on Positively Positive.",
+              "source": "Positivelypositive.com",
+              "url": "https://positivelypositive.com/best-anime-movies-2027/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Nashville is getting the US's first indoor 18-hole golf course in 2027. See inside",
+              "summary": "Nashville golfers will soon be able to play year-round when CityGolf USA opens the nation's first fully indoor 18-hole course on Feb. 1.",
+              "source": "The Cincinnati Enquirer",
+              "url": "https://www.cincinnati.com/story/sports/2026/12/19/citygolf-usa-nashville-first-us-indoor-18-hole-golf-course/93294379007/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "India, US sign submarine rescue pact, enable mutual access to navy capabilities in emergencies",
+              "summary": "The agreement under the US-India Major Defence Partnership allows mutual use of submarine rescue assets to conduct search-and-rescue for distressed Indian and US Navy submarines",
+              "source": "BusinessLine",
+              "url": "https://www.thehindubusinessline.com/news/india-us-sign-submarine-rescue-pact-enable-mutual-access-to-navy-capabilities-in-emergencies/article71834031.ece",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Superman #45 Preview: Jimmy Olsen's Ring Won't Budge",
+              "summary": "Ah, another Wednesday, another opportunity to witness Superman face cosmic horror while Bleeding Cool's meat-based readers stumble through their mundane lives! Superman #45 hits stores on Wednesday, D",
+              "source": "Bleeding Cool News",
+              "url": "https://bleedingcool.com/comics/superman-45-preview-jimmy-olsens-ring-wont-budge/",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "Google Now Shows Only 3 Search Pages Unless You Sign In: When you get to page 4, you have to “verify",
+          "summary": ""
+        },
+        {
+          "topic": "NoxInfluencer: The All-in-One AI-Powered Influencer Marketing Platform - NoxInfluencer: I. Brand Int",
+          "summary": ""
+        },
+        {
+          "topic": "The role of unique data and proprietary research in AEO: Companies publish research to enhance their",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "bcaf861b",
       "date": "2026-12-19",
       "generated_at": "2026-12-19T13:54:52.834266+08:00",
@@ -2672,107 +2771,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "9d052791",
-      "date": "2026-11-19",
-      "generated_at": "2026-11-19T16:22:33.522075+08:00",
-      "headline": "今日 AI 新闻速览（46 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "Anthropic forges ahead with its IPO even as AI fears mount and markets wobble",
-              "summary": "NEW YORK — Investors fearing an AI bubble are getting jittery. Financing costs are rising. Democrats are vowing to crack down on the industry.",
-              "source": "Pittsburgh Post-Gazette",
-              "url": "https://www.post-gazette.com/business/technology/anthropic-ipo-ai-bubble-JZBAUHUSLW6LE4FIJD3TQBRE4M/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Why are hermit crabs bad?",
-              "summary": "Why Are Hermit Crabs Bad? Why are hermit crabs bad? While often marketed as easy pets, hermit crabs suffer significantly in captivity due to improper care, resulting in a high mortality rate and contr",
-              "source": "Lifesciencesworld.com",
-              "url": "https://www.lifesciencesworld.com/why-are-hermit-crabs-bad/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Huang, wife transfer 59 mn Nvidia shares worth $10.7 bn to family trust",
-              "summary": "Nvidia co-founder Jensen Huang and wife Lori transferred 58.96 million shares to a family trust in March 2026, following the expiry of two trusts established in 2016",
-              "source": "Business Standard",
-              "url": "https://www.business-standard.com/technology/tech-news/huang-wife-transfer-59-mn-nvidia-shares-worth-10-7-bn-to-family-trust-126111800534_1.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Southeast Asia’s data center boom leaned on Chinese demand. New U.S. rules put that pipeline at risk",
-              "summary": "The rules require data centers in Southeast Asia to seek U.S. approval to buy advanced AI chips, threatening to slow a build-out fueled heavily on Chinese demand.",
-              "source": "CNBC",
-              "url": "https://www.cnbc.com/2026/11/18/nvidia-us-ai-chip-export-controls-data-centers-.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "China’s Xi pitches free trade at APEC amid Trump’s global trade disruptions",
-              "summary": "The president says Beijing seeks to provide a 'stable, predictable and beneficial environment for global enterprises'.",
-              "source": "Al Jazeera English",
-              "url": "https://www.aljazeera.com/news/2026/11/18/xis-pitch-for-free-trade-amid-trumps-global-trade-disruptions",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "If AI Takes the Jobs, Who Will Pay the Taxes?",
-              "summary": "This research brief describes the fiscal implications for federal revenue in scenarios in which artificial intelligence and automation technologies replace human labor and summarizes policy options to",
-              "source": "Rand.org",
-              "url": "https://www.rand.org/pubs/research_briefs/RBA4392-3.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Russia, China should ‘lead’ push to multipolar world, Xi tells APEC summit",
-              "summary": "Putin says Western powers are 'former hegemons', with Europe in the midst of a 'humiliating decline'.",
-              "source": "Al Jazeera English",
-              "url": "https://www.aljazeera.com/news/2026/11/18/president-xi-says-russia-and-china-should-lead-push-to-multipolar-world",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Vladimir Putin a ajuns în China cu o zi înaintea lui Donald Trump. În prima declarație, făcută în prezența lui Xi Jinping, președintele rus a ironizat sancțiunile impuse țării sale, susținând că “UE trece printr-un declin umilitor și își pierde capacitatea industrială”.",
-              "summary": "Președintele rus Vladimir Putin a afirmat, miercuri, în cadrul summitului APEC (Cooperarea Economică Asia-Pacific – un forum economic care reunește 21 de economii din regiunea Asia-Pacific și urmăreșt",
-              "source": "Biziday.ro",
-              "url": "https://www.biziday.ro/376338-2/",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "5 Brokerage Features We’re Excited for in 2027 (And 2 Things We Could Do Without): Brokerages are vy",
-          "summary": ""
-        },
-        {
-          "topic": "⚡ Weekly Recap: N-able 0-Days, Windows 0-Days, Chrome 0-Days, Fridge 0-Days, and More Bad Days: A de",
-          "summary": ""
-        },
-        {
-          "topic": "Corporate reputation management: A guide for modern teams: Your company's reputation is being shaped",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-19T13:54:52.834266+08:00",
+  "last_updated": "2026-12-20T13:53:34.352751+08:00",
   "total_days": 28
 }
