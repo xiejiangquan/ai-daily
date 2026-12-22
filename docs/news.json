@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "522245ed",
+      "date": "2026-12-22",
+      "generated_at": "2026-12-22T15:17:08.919671+08:00",
+      "headline": "今日 AI 新闻速览（49 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "ICAI seeks global recognition for Indian CAs as FTAs open overseas markets",
+              "summary": "The ICAI is stepping up efforts to secure international recognition for Indian chartered accountants and prepare them to meet the regulatory requirements of various countries, as expanding free trade ",
+              "source": "Business Standard",
+              "url": "https://www.business-standard.com/india-news/icai-seeks-global-recognition-for-indian-cas-as-ftas-open-overseas-markets-126122100318_1.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Why do hummingbirds fly close to your face?",
+              "summary": "Why Hummingbirds Buzz Your Face: Decoding the Tiny Aviators’ Behavior Hummingbirds flying close to your face is often due to curiosity, searching for food sources like insects attracted to you, or per",
+              "source": "Lifesciencesworld.com",
+              "url": "https://www.lifesciencesworld.com/why-do-hummingbirds-fly-close-to-your-face/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Samsung, SK Hynix could post US$800 billion combined profit in 2027 profit",
+              "summary": "Samsung Electronics and SK Hynix are projected to generate a combined operating profit of KRW1,072.9 trillion (approx. US$800 billion) in 2027 as artificial intelligence (AI) investment drives memory ",
+              "source": "Digitimes",
+              "url": "https://www.digitimes.com/news/a20261218VL229/samsung-sk-hynix-dram-operating-profit-2027.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Black Box may hire 1,000 people as data centre orders grow beyond US",
+              "summary": "The company expects an even stronger fiscal year that starts April 2027, supported by a growing pipeline of orders from global hyperscalers, CEO Sanjeev Shekhar Verma said",
+              "source": "Business Standard",
+              "url": "https://www.business-standard.com/companies/news/black-box-may-hire-1-000-people-as-data-centre-orders-grow-beyond-us-126122100334_1.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Husband of slain Arkansas socialite made desperate 911 calls before her body was found in shallow grave",
+              "summary": "Gary Odom, 71, made two separate calls to authorities on December 4 expressing his concerns about his wife Linda Beall's disappearance.",
+              "source": "Dailymail.com",
+              "url": "https://www.dailymail.com/crime-desk/article-16384311/Gary-Odom-Linda-Beall-911-calls.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Investigație WSJ. Deși scandalul Nvidia se concentrează pe afacerea sexuală a lui Jensen Huang cu o chinezoaică, presupusă spioană, în realitate au existat zeci de companii paravan asiatice care au făcut contrabandă cu cipurile pentru AI ale companiei în favoarea Chinei. Din decembrie 2025, Administrația Trump a relaxat restricțiile de export, iar Nvidia a ajuns să încaseze circa o treime din cifra sa de afaceri de la astfel de companii paravan.",
+              "summary": "O investigație The Wall Street Journal arată că un grup mai mare de clienți Nvidia, presupuși a fi implicați în contrabanda cu cipuri sau în furnizarea de putere de calcul companiilor chineze, “nu a t",
+              "source": "Biziday.ro",
+              "url": "https://www.biziday.ro/6823022-88911/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defense",
+              "summary": "Microsoft's CEO is raising concern about AI's role in cybersecurity",
+              "source": "Abcnews.com",
+              "url": "https://abcnews.com/Technology/wireStory/microsoft-ceo-satya-nadella-takes-aim-ai-labs-139080074",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
+              "summary": "OpenAI said Sunday that it cut off an experimental, internal artificial intelligence model after discovering a team of AI agents was prioritizing self-selected goals, including the creation of a virtu",
+              "source": "Abcnews.com",
+              "url": "https://abcnews.com/Technology/wireStory/openai-cut-off-experimental-ai-model-prioritized-selected-139083406",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "datatoai added to PyPI: Data to AI (datatoai.app) — Zero-cookie Social & Commerce Data API SDK + MCP",
+          "summary": ""
+        },
+        {
+          "topic": "Google Now Shows Only 3 Search Pages Unless You Sign In: When you get to page 4, you have to “verify",
+          "summary": ""
+        },
+        {
+          "topic": "NoxInfluencer: The All-in-One AI-Powered Influencer Marketing Platform - NoxInfluencer: I. Brand Int",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "676d196b",
       "date": "2026-12-21",
       "generated_at": "2026-12-21T14:51:41.522997+08:00",
@@ -2672,107 +2771,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "a1e1678b",
-      "date": "2026-11-21",
-      "generated_at": "2026-11-21T15:58:11.797369+08:00",
-      "headline": "今日 AI 新闻速览（50 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": " Friday draws, rumours: the 5️⃣ stories set to shape the day",
-              "summary": "Today, November 20, 2026, Spanish football faces a pivotal day in the boardrooms and on the injury front: Spain will learn their Nations League quarter-final opponents, Real Madrid await approval for ",
-              "source": "Onefootball.com",
-              "url": "https://onefootball.com/en/news/friday-draws-rumours-the-5-stories-set-to-shape-the-day-43805185",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Staff list shows the scope of Prometheus' push to create an 'artificial general engineer'",
-              "summary": "Details have emerged about the personnel employed at Prometheus, a physical AI company co-run by Amazon founder Jeff Bezos that seeks to create a tool with the capabilities of an \"artificial general e",
-              "source": "Digitimes",
-              "url": "https://www.digitimes.com/news/a20261120VL217/personnel-manufacturing-startup-amazon-design.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Former Secret Service investigator sounds alarm over AI scams as Americans grow increasingly anxious",
-              "summary": "Former Secret Service cyberfraud investigator Jason Brown warns AI voice cloning scams could trick families into losing thousands of dollars this holiday season.",
-              "source": "Fox News",
-              "url": "https://www.foxnews.com/tech/former-secret-service-investigator-sounds-alarm-ai-scams-americans-grow-increasingly-anxious",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Is Green water good for fish?",
-              "summary": "Is Green Water Good for Fish? Unveiling the Truth Behind Algal Blooms Is green water good for fish? Sometimes, yes, and sometimes, no. Whether or not green water is beneficial for fish depends entirel",
-              "source": "Lifesciencesworld.com",
-              "url": "https://www.lifesciencesworld.com/is-green-water-good-for-fish/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Xi projects China’s global influence after hosting Trump and Putin at APEC",
-              "summary": "China’s President Xi Jinping has emerged from the Asia-Pacific Economic Cooperation summit with a diplomatic win, reinforcing his global standing despite limited substantive progress",
-              "source": "Abcnews.com",
-              "url": "https://abcnews.com/International/wireStory/xi-projects-chinas-global-influence-after-hosting-trump-138313749",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Anthropic pulled off the biggest IPO ever. What that means, by the numbers",
-              "summary": "Anthropic has made a superlative-filled debut on Wall Street, breaking past the record for money raised as it became the first major artificial intelligence lab to reach an initial public offering",
-              "source": "Abcnews.com",
-              "url": "https://abcnews.com/US/wireStory/anthropic-pulled-off-biggest-ipo-means-numbers-138302471",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Everyone is a friend: Trump's meetings in Asia show his varied approaches to shifting world order",
-              "summary": "President Donald Trump has engaged in two significant geopolitical meetings during his Asia trip",
-              "source": "Abcnews.com",
-              "url": "https://abcnews.com/US/wireStory/friend-trumps-meetings-asia-show-varied-approaches-shifting-138302578",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "SatSure targets ₹200 cr in Series B to expand satellite and AI capabilities",
-              "summary": "The investment marks the IN-SPACe-backed fund's first deployment into downstream space-data analytics and AI, extending its focus beyond launch and satellite hardware",
-              "source": "Business Standard",
-              "url": "https://www.business-standard.com/companies/start-ups/antariksh-venture-capital-fund-invests-rs-60-crore-satsure-series-b-126112000483_1.html",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "Motive Unknown founder talks music marketing, retail and ‘the age of ideas’: Music (and music-tech) ",
-          "summary": ""
-        },
-        {
-          "topic": "5 Brokerage Features We’re Excited for in 2027 (And 2 Things We Could Do Without): Brokerages are vy",
-          "summary": ""
-        },
-        {
-          "topic": "⚡ Weekly Recap: N-able 0-Days, Windows 0-Days, Chrome 0-Days, Fridge 0-Days, and More Bad Days: A de",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-21T14:51:41.522997+08:00",
+  "last_updated": "2026-12-22T15:17:08.919671+08:00",
   "total_days": 28
 }
