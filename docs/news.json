@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "aef07322",
+      "date": "2026-12-23",
+      "generated_at": "2026-12-23T14:52:47.087663+08:00",
+      "headline": "今日 AI 新闻速览（50 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "Pauline Hanson blasts Anthony Albanese and Tony Burke over Australia's cyber chaos as major retailers suffer data breaches",
+              "summary": "Pauline Hanson has accused the Albanese government as being 'completely unprepared'.",
+              "source": "Dailymail.com",
+              "url": "https://www.dailymail.com/news/article-16387547/pauline-hanson-albanese-burke-australia-cyberattack.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Can sugar gliders have yogurt?",
+              "summary": "Can Sugar Gliders Have Yogurt? A Comprehensive Guide Can sugar gliders have yogurt? The answer is complex: while small amounts of plain, unsweetened yogurt can be offered as an occasional treat, it sh",
+              "source": "Lifesciencesworld.com",
+              "url": "https://www.lifesciencesworld.com/can-sugar-gliders-have-yogurt/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Criminal groups, not state actors, are behind a wave of cyberattacks: Australia",
+              "summary": "Cybersecurity officials say recent data breaches targeting Australian businesses were orchestrated by overseas criminal syndicates, not state actors",
+              "source": "Abcnews.com",
+              "url": "https://abcnews.com/Technology/wireStory/australia-criminal-groups-state-actors-wave-cyberattacks-139114018",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "US Congress approves restrictions on AI chip exports",
+              "summary": "The measures aim to keep China from acquiring chips vital to the artificial intelligence industry. Beijing called the US measures \"egregious,\" and leaders in the EU and the Netherlands were also criti",
+              "source": "DW (English)",
+              "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "dakhni added to PyPI",
+              "summary": "Deccani Language Processing & Intelligence Framework - computational linguistics, regional language processing and digital heritage preservation for Dakhni (Deccani).",
+              "source": "Pypi.org",
+              "url": "https://pypi.org/project/dakhni/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Indonesia adopts five-point strategy for quarantine service integrity",
+              "summary": "The Indonesian Quarantine Agency (Barantin) is rolling out a five-point strategy to strengthen oversight and service governance, improve personnel integrity, ...",
+              "source": "Antaranews.com",
+              "url": "https://en.antaranews.com/news/451034/indonesia-adopts-five-point-strategy-for-quarantine-service-integrity",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Asia-Pacific trades mixed after US chip bill",
+              "summary": "Major stock market indexes in the Asia-Pacific region traded mixed on Tuesday after the United States adopted a bill to limit artificial intelligence (AI) semiconductor exports, which has already face",
+              "source": "Biztoc.com",
+              "url": "https://biztoc.com/x/1b46bf8f4dcac072",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Anthropic expects self-improving AI to emerge by mid-2027, raising concerns",
+              "summary": "The Claude developer expects recursive self-improvement to enable AI systems to build and upgrade models without human intervention by next year",
+              "source": "Business Standard",
+              "url": "https://www.business-standard.com/technology/artificial-intelligence/anthropic-expects-self-improving-ai-to-emerge-by-mid-2027-raising-concerns-126122200365_1.html",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "4k malicious agent skills on skills.sh deliver a Windows infostealer: JFrog Security Research found ",
+          "summary": ""
+        },
+        {
+          "topic": "datatoai added to PyPI: Data to AI (datatoai.app) — Zero-cookie Social & Commerce Data API SDK + MCP",
+          "summary": ""
+        },
+        {
+          "topic": "Google Now Shows Only 3 Search Pages Unless You Sign In: When you get to page 4, you have to “verify",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "522245ed",
       "date": "2026-12-22",
       "generated_at": "2026-12-22T15:17:08.919671+08:00",
@@ -2672,107 +2771,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "81fee064",
-      "date": "2026-11-22",
-      "generated_at": "2026-11-22T15:44:53.213818+08:00",
-      "headline": "今日 AI 新闻速览（49 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "Indian markets nearing end of consolidation phase, financials and consumption look attractive: HSBC",
-              "summary": "Recent foreign investor inflows and improving global sentiment have supported the recovery, though elevated bond yields and crude prices remain concerns",
-              "source": "BusinessLine",
-              "url": "https://www.thehindubusinessline.com/markets/indian-markets-nearing-end-of-consolidation-phase-financials-and-consumption-look-attractive-hsbc/article71727634.ece",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "☕️ The craziest own goal ever, Kane and the 5️⃣ stories of the day",
-              "summary": "After the international break, club football returns to our lives at its very best, with the spotlight on the Bernabéu and Seville.And here are five stories we’ve picked out to help you start your ...",
-              "source": "Onefootball.com",
-              "url": "https://onefootball.com/en/news/the-craziest-own-goal-ever-kane-and-the-5-stories-of-the-day-43811080",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "What is the position of the lateral line?",
-              "summary": "Understanding the Lateral Line: Its Role and Position in Aquatic Life The position of the lateral line is crucial for aquatic animals, serving as a sensory system that detects water movements and pres",
-              "source": "Lifesciencesworld.com",
-              "url": "https://www.lifesciencesworld.com/what-is-the-position-of-the-lateral-line/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Amazon, Google, Microsoft, Meta and Oracle: The 5 Companies Using AI the Most as Spending Tops $700 Billion",
-              "summary": "Amazon, Alphabet, Microsoft, Meta and Oracle are leading an unprecedented AI investment surge, with combined capital spending expected to exceed $720 billion in 2026 amid investor concerns.",
-              "source": "Ibtimes.com.au",
-              "url": "https://www.ibtimes.com.au/big-tech-ai-spending-2026-amazon-google-microsoft-meta-oracle-1879059",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "How Many US Programmer Jobs Has AI Replaced in 2026? The Real Numbers Behind the Layoff Fears May Surprise You",
-              "summary": "Employers cited AI in 121,401 US job cuts through October, but no official data tracks programmer losses. Younger developers face pressure as hiring slowly recovers for experienced workers.",
-              "source": "Ibtimes.com.au",
-              "url": "https://www.ibtimes.com.au/ai-linked-us-job-cuts-programmer-losses-unclear-1879061",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "What Jobs Will AI Replace the Most in 2027? Data Entry, Customer Service and Entry-Level Office Roles Top List",
-              "summary": "Economists and researchers identify data entry, customer service, clerical work and junior programming as among the roles most exposed to AI-driven task automation by 2027.",
-              "source": "Ibtimes.com.au",
-              "url": "https://www.ibtimes.com.au/ai-exposure-routine-jobs-2027-1879057",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Elon Musk Floats Amazon Rival After Grok Bots Get Blocked, and Fans Are Already Pitching Names Like Grokazon",
-              "summary": "Elon Musk has suggested creating an Amazon competitor after a dispute over Grok shopping bots, prompting name ideas online despite no formal retail plan being announced.",
-              "source": "Ibtimes.com.au",
-              "url": "https://www.ibtimes.com.au/elon-musk-amazon-rival-ai-shopping-bots-1879054",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Anthropic's post-IPO slide shows hype not enough to ease AI investor fears | The National",
-              "summary": "Anthropic's post-IPO slide shows hype not enough to ease AI investor fears | The Nationalthenationalnews.com",
-              "source": "Thenationalnews.com",
-              "url": "https://www.thenationalnews.com/business/markets/2026/11/21/anthropics-post-ipo-slide-shows-hype-not-enough-to-ease-ai-investor-fears/",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "Motive Unknown founder talks music marketing, retail and ‘the age of ideas’: Music (and music-tech) ",
-          "summary": ""
-        },
-        {
-          "topic": "5 Brokerage Features We’re Excited for in 2027 (And 2 Things We Could Do Without): Brokerages are vy",
-          "summary": ""
-        },
-        {
-          "topic": "⚡ Weekly Recap: N-able 0-Days, Windows 0-Days, Chrome 0-Days, Fridge 0-Days, and More Bad Days: A de",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-22T15:17:08.919671+08:00",
+  "last_updated": "2026-12-23T14:52:47.087663+08:00",
   "total_days": 28
 }
