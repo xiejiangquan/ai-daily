@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "a63c712b",
+      "date": "2026-12-24",
+      "generated_at": "2026-12-24T15:00:40.511202+08:00",
+      "headline": "今日 AI 新闻速览（49 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+              "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+              "source": "Wired",
+              "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Tech developers turn to witches, astrologers over AI fears",
+              "summary": "US tech executives are reportedly hiring witches, astrologers and psychics as AI raises uncertainty about work and business, Business Insider reports.\n\nRead More: https://punchng.com/tech-developers-t",
+              "source": "The Punch",
+              "url": "https://punchng.com/tech-developers-turn-to-witches-astrologers-over-ai-fears/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "AI slop at Christmas markets is ruining my livelihood",
+              "summary": "A graphic designer says the rise of signs and branding created by AI is a threat to her livelihood.",
+              "source": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c3rrrldkvx00o",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Nvidia to rent AI chips instead of selling them where export concerns arise: What Jensen Huang said",
+              "summary": "Nvidia plans to rent AI chips instead of selling them where export or end-use concerns arise, CEO Jensen Huang said. The move would give the company greater control over its technology while creating ",
+              "source": "Livemint",
+              "url": "https://www.livemint.com/companies/people/nvidia-to-rent-ai-chips-instead-of-selling-them-where-export-concerns-arise-what-jensen-huang-said-11798007361360.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Cyberattacks hit 49 countries, 68 industries in December — Report",
+              "summary": "Cyberattacks hit 49 countries and 68 industries in December, KonBriefing Research says, with banks, telecoms and governments among the victims.\n\nRead More: https://punchng.com/cyberattacks-hit-49-coun",
+              "source": "The Punch",
+              "url": "https://punchng.com/cyberattacks-hit-49-countries-68-industries-in-december-report/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Do crappie do well in ponds?",
+              "summary": "Do Crappie Do Well in Ponds? Maximizing Your Pond’s Potential Yes, crappie can thrive in ponds, but their success depends heavily on proper pond management and understanding their specific needs to pr",
+              "source": "Lifesciencesworld.com",
+              "url": "https://www.lifesciencesworld.com/do-crappie-do-well-in-ponds/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Families fall behind on electricity bills",
+              "summary": "Business Today: The best news, analysis and comment from The Irish Times business desk",
+              "source": "The Irish Times",
+              "url": "https://www.irishtimes.com/business/2026/12/23/families-fall-behind-on-electricity-bills/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Wiretapping fallout ahead of Christmas, Dendias’ voucher scheme, the final Ellinikon deals and a Brussels gold rush for Greek IT firms",
+              "summary": "The political fallout from the wiretapping trial, Dendias’ planned financial support for military personnel, the latest developments at Ellinikon and the new business opportunities for Greek IT compan",
+              "source": "Protothema.gr",
+              "url": "https://en.protothema.gr/2026/12/23/wiretapping-fallout-ahead-of-christmas-dendias-voucher-scheme-the-final-ellinikon-deals-and-a-brussels-gold-rush-for-greek-it-firms/",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "Bitcoin Jumps to $50k as Anthropic’s Claude Notes Fuel Rally Narrative: Bitcoin jumped 7.3% as Anthr",
+          "summary": ""
+        },
+        {
+          "topic": "4k malicious agent skills on skills.sh deliver a Windows infostealer: JFrog Security Research found ",
+          "summary": ""
+        },
+        {
+          "topic": "datatoai added to PyPI: Data to AI (datatoai.app) — Zero-cookie Social & Commerce Data API SDK + MCP",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "aef07322",
       "date": "2026-12-23",
       "generated_at": "2026-12-23T14:52:47.087663+08:00",
@@ -2672,107 +2771,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "8163f451",
-      "date": "2026-11-23",
-      "generated_at": "2026-11-23T16:34:27.160196+08:00",
-      "headline": "今日 AI 新闻速览（50 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "Cosmos Health Reports Record Nine-Month Revenue of $53.6 Million, Up 18%; Q3 Gross Margin Up 465 Basis Points Sequentially; Total Debt Down 34% and Stockholders' Equity Up 21% Since Year-End",
-              "summary": "Record nine-month revenue of $53.59 million, up 17.6% from $45.57 million, driven by strong momentum across core operating segmentsQ3 gross margin rebounded to 12.6%, up 465 basis points from 7.96% in",
-              "source": "Newswire.com",
-              "url": "https://www.newswire.com/news/see-2472979",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Do fish like treats?",
-              "summary": "Do Fish Like Treats? Unveiling Aquatic Culinary Preferences Yes, fish generally enjoy treats, offering both enrichment and nutritional variety beyond their standard diet. Understanding these aquatic c",
-              "source": "Lifesciencesworld.com",
-              "url": "https://www.lifesciencesworld.com/do-fish-like-treats/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Watch: RESCENE Takes 5th Win For “With” On “Inkigayo”; Performances By TXT, BESTie, NCT DREAM, And More",
-              "summary": "RESCENE has snagged a fifth music show trophy for “With”! On the November 22 episode of SBS’s “Inkigayo,” the candidates for first place were ILLIT’s “You’re Under Arrest,” RESCENE’s “With,” and artif",
-              "source": "soompi",
-              "url": "https://www.soompi.com/article/1889528wpp/watch-rescene-takes-5th-win-for-with-on-inkigayo-performances-by-txt-bestie-nct-dream-and-more",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Google pledges $5 million to IIT Kharagpur for advanced AI research",
-              "summary": "Google has pledged USD 5 million to IIT Kharagpur to strengthen advanced artificial intelligence (AI) research, expand educational opportunities and develop the next generation of technology professio",
-              "source": "Business Standard",
-              "url": "https://www.business-standard.com/industry/news/google-pledges-5-million-to-iit-kharagpur-for-advanced-ai-research-126112200267_1.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "SERAP sues NDPC, INEC over AI manipulation of voters’ register",
-              "summary": "SERAP has sued NDPC and INEC at the Federal High Court, Abuja, seeking an independent probe into AI-generated photos and possible data breaches in the vote\n\nRead More: https://punchng.com/serap-sues-n",
-              "source": "The Punch",
-              "url": "https://punchng.com/serap-sues-ndpc-inec-over-ai-manipulation-of-voters-register/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "☕️ Paredes' scare, a chokehold on the boss and the day's 5️⃣ stories",
-              "summary": "Madrid came from behind to win yesterday, Chelsea and City slipped up, and Barcelona play today...but we still can't get enough football stories, so here are five to get your Sunday off to the best po",
-              "source": "Onefootball.com",
-              "url": "https://onefootball.com/en/news/paredes-scare-a-chokehold-on-the-boss-and-the-days-5-stories-43817577",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Google pledges $5 million to IIT Kharagpur for AI research",
-              "summary": "IIT Kharagpur Director Suman Chakraborty says Sundar Pichai, an alumnus and CEO of Google, played a key role in facilitating the funding for the institute",
-              "source": "BusinessLine",
-              "url": "https://www.thehindubusinessline.com/info-tech/google-pledges-5-million-to-iit-kharagpur-for-ai-research/article71730898.ece",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "India does not have FANGs or MANGOes, but has WITCH companies, says PPFAS Mutual Fund’s Rajeev Thakkar",
-              "summary": "PPFAS Mutual Fund continues to hold IT services stocks despite concerns over AI disrupting traditional business models, with exposure below 10% of its portfolio. CIO Rajeev Thakkar explains why negati",
-              "source": "Economictimes.com",
-              "url": "https://m.economictimes.com/mf/mf-news/india-does-not-have-fangs-or-mangoes-but-has-witch-companies-says-ppfas-mutual-funds-rajeev-thakkar/articleshow/136069789.cms",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "Motive Unknown founder talks music marketing, retail and ‘the age of ideas’: Music (and music-tech) ",
-          "summary": ""
-        },
-        {
-          "topic": "5 Brokerage Features We’re Excited for in 2027 (And 2 Things We Could Do Without): Brokerages are vy",
-          "summary": ""
-        },
-        {
-          "topic": "⚡ Weekly Recap: N-able 0-Days, Windows 0-Days, Chrome 0-Days, Fridge 0-Days, and More Bad Days: A de",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-23T14:52:47.087663+08:00",
+  "last_updated": "2026-12-24T15:00:40.511202+08:00",
   "total_days": 28
 }
