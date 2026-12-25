@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "7120209a",
+      "date": "2026-12-25",
+      "generated_at": "2026-12-25T15:23:02.044850+08:00",
+      "headline": "今日 AI 新闻速览（48 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "What do squirrels do when it’s really hot outside?",
+              "summary": "What Do Squirrels Do When It’s Really Hot Outside? Staying Cool in the Heat When temperatures soar, squirrels engage in a variety of behaviors to stay cool, including seeking shade, reducing activity,",
+              "source": "Lifesciencesworld.com",
+              "url": "https://www.lifesciencesworld.com/what-do-squirrels-do-when-its-really-hot-outside/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "China says talks ongoing as trade truce with US extended",
+              "summary": "The renewal was widely expected but was thrown into doubt after US lawmakers passed legislation to tighten controls on vital AI chip exports.",
+              "source": "Free Malaysia Today",
+              "url": "https://www.freemalaysiatoday.com/category/world/2026/12/24/china-says-will-keep-talking-as-trade-truce-with-us-extended",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Asian shares rise on US-China trade truce extension, rally by US stocks",
+              "summary": "Asian shares mostly climbed Thursday after US stocks rose and the Trump administration said Washington and Beijing agreed to extend their trade truce for six months until July.\nChina's Ministry of Com",
+              "source": "Business Standard",
+              "url": "https://www.business-standard.com/markets/news/asian-shares-rise-on-us-china-trade-truce-extension-rally-by-us-stocks-126122400314_1.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "What do sugar gliders need in their cages?",
+              "summary": "What Do Sugar Gliders Need in Their Cages? Creating a safe and stimulating environment is crucial for these nocturnal marsupials. Sugar gliders require a specially designed cage equipped with climbing",
+              "source": "Lifesciencesworld.com",
+              "url": "https://www.lifesciencesworld.com/what-do-sugar-gliders-need-in-their-cages/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+              "summary": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purch",
+              "source": "Europa.eu",
+              "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "In 2026 AI went from doing chores to draining wallets, then threw a wedding",
+              "summary": "Artificial intelligence had a year of contradictions in 2026. It became a personal assistant, helping people manage everyday tasks, while also making fraud harder to detect, unsettling financial marke",
+              "source": "Business Standard",
+              "url": "https://www.business-standard.com/technology/tech-news/in-2026-ai-went-from-doing-chores-to-draining-wallets-then-threw-a-wedding-126122400148_1.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Where is AI heading in 2027? The trends that may shape the year ahead",
+              "summary": "AI could further change how scientific research is conducted, producing results that would take human researchers much longer to reach.",
+              "source": "Business Standard",
+              "url": "https://www.business-standard.com/technology/tech-news/where-is-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-126122400361_1.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Indian banks seek to enhance cyber insurance coverage as AI risks mount",
+              "summary": "SBI, Bank of Baroda, ICICI Bank and Axis Bank are in talks with insurers and advisers to strengthen protection against financial losses, data breaches and system disruptions",
+              "source": "Business Standard",
+              "url": "https://www.business-standard.com/industry/banking/indian-banks-seek-to-enhance-cyber-insurance-coverage-as-ai-risks-mount-126122400320_1.html",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "Show HN: AI Content Studio – open-source, looking for partners/developers: AI Content Studio has rea",
+          "summary": ""
+        },
+        {
+          "topic": "Bitcoin Jumps to $50k as Anthropic’s Claude Notes Fuel Rally Narrative: Bitcoin jumped 7.3% as Anthr",
+          "summary": ""
+        },
+        {
+          "topic": "4k malicious agent skills on skills.sh deliver a Windows infostealer: JFrog Security Research found ",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "a63c712b",
       "date": "2026-12-24",
       "generated_at": "2026-12-24T15:00:40.511202+08:00",
@@ -2672,107 +2771,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "bbe64019",
-      "date": "2026-11-24",
-      "generated_at": "2026-11-24T18:39:51.494731+08:00",
-      "headline": "今日 AI 新闻速览（49 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "CrowdStrike snaps up Zscaler in $44 billion deal as cyber threats mount",
-              "summary": "Nov 23 : CrowdStrike will acquire Zscaler in a $43.9 billion all-stock deal, the biggest cybersecurity acquisition on record, uniting two major players as advances in artificial intelligence fuel incr",
-              "source": "CNA",
-              "url": "https://www.channelnewsasia.com/business/crowdstrike-snaps-up-zscaler-in-44-billion-deal-cyber-threats-mount-6574651",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "India’s Visakhapatnam looks to Singapore for ideas to tackle water shortages amid data centre expansion",
-              "summary": "A Singapore-inspired water management approach could offer a way forward as billions of dollars in data centre investments raise concerns over the city’s strained water supplies.",
-              "source": "CNA",
-              "url": "https://www.channelnewsasia.com/asia/india-visakhapatnam-singapore-ideas-water-shortages-6574501",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Salesforce CEO Marc Benioff admits there is no one pricing model, explains 6 ways how AI is changing software sales",
-              "summary": "Salesforce's CEO, Marc Benioff, has unveiled a dynamic pricing strategy tailored to meet diverse client needs in the AI-driven marketplace. The company plans to introduce six unique pricing models tha",
-              "source": "The Times of India",
-              "url": "https://timesofindia.indiatimes.com/technology/tech-news/salesforce-ceo-marc-benioff-admits-there-is-no-one-pricing-model-explains-6-ways-how-ai-is-changing-software-sales/articleshow/136098688.cms",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Penny Wong sounds alarm over US-China rivalry and the risk of conflict",
-              "summary": "Foreign Minister Penny Wong says growing competition between the US and China is making the world more dangerous, and Australia must join forces with other nations to protect its interests.",
-              "source": "ABC News (AU)",
-              "url": "https://www.abc.net.au/news/2026-11-23/wong-sounds-alarm-over-us-china-rivalry/107418278",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Nvidia needs to think like a bank—here's why",
-              "summary": "Banks must know who is on the other side of a transaction. Nvidia needs to know who controls the buyer, who will use the chips and where they will be installed.",
-              "source": "Livemint",
-              "url": "https://www.livemint.com/opinion/online-views/nvidia-needs-to-think-like-a-bank-heres-why-11795366843932.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "OpenAI chief scientist reveals one metric that could predict AI's next big leap; says 2027 could be crucial",
-              "summary": "OpenAI Chief Scientist Jakub Pachocki emphasizes the importance of perplexity as a measure of AI advancements. He anticipates significant breakthroughs in artificial intelligence by the year 2027. Pro",
-              "source": "The Times of India",
-              "url": "https://timesofindia.indiatimes.com/technology/tech-news/openai-chief-scientist-reveals-one-metric-that-could-predict-ais-next-big-leap-says-2027-could-be-crucial/articleshow/136098449.cms",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Expert.ai introduces its new identity to the market: Vertical AI at the heart of competitiveness in regulated industries",
-              "summary": "The Group is consolidating its position in Vertical AI and strengthening its organization to support the transformation, growth and competitiveness of businesses, public administrations and healthcare",
-              "source": "Biztoc.com",
-              "url": "https://biztoc.com/x/55573c89dd76dc99",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Indonesian Stocks Rally 1.35% as Prabowo Holds Talks With MSCI CEO",
-              "summary": "Indonesian stocks rose 1.35% as Prabowo held direct talks with MSCI's CEO to discuss the country's market classification.",
-              "source": "Jakartaglobe.id",
-              "url": "https://jakartaglobe.id/business/indonesian-stocks-rally-135-as-prabowo-holds-talks-with-msci-ceo",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "Motive Unknown founder talks music marketing, retail and ‘the age of ideas’: Music (and music-tech) ",
-          "summary": ""
-        },
-        {
-          "topic": "5 Brokerage Features We’re Excited for in 2027 (And 2 Things We Could Do Without): Brokerages are vy",
-          "summary": ""
-        },
-        {
-          "topic": "⚡ Weekly Recap: N-able 0-Days, Windows 0-Days, Chrome 0-Days, Fridge 0-Days, and More Bad Days: A de",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-24T15:00:40.511202+08:00",
+  "last_updated": "2026-12-25T15:23:02.044850+08:00",
   "total_days": 28
 }
