@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "43ec1cd7",
+      "date": "2026-12-26",
+      "generated_at": "2026-12-26T14:58:05.507523+08:00",
+      "headline": "今日 AI 新闻速览（50 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "India needs Rs 2.5 lakh crore annual investment in renewables from 2027 to meet 500-GW target",
+              "summary": "India's renewable energy sector faces a major shift in 2027, with annual investments of Rs 2.5 lakh crore and at least 50 GW of new capacity needed to meet its 2030 clean energy targets. Battery stora",
+              "source": "Economictimes.com",
+              "url": "https://m.economictimes.com/industry/renewables/india-needs-rs-2-5-lakh-crore-annual-investment-in-renewables-from-2027-to-meet-500-gw-target/articleshow/137034083.cms",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "How often should you clean fish tank glass?",
+              "summary": "How Often Should You Clean Fish Tank Glass? The ideal frequency for cleaning your fish tank glass is every 1-2 weeks, depending on the specific conditions of your aquarium and the buildup of algae or ",
+              "source": "Lifesciencesworld.com",
+              "url": "https://www.lifesciencesworld.com/how-often-should-you-clean-fish-tank-glass/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "From rogue AI agents to billionaire power plays: How 2026 turned tech's strangest moments into serious questions about privacy, democracy and who controls our digital lives",
+              "summary": "In 2026, artificial intelligence spread far beyond chatbots, prompting disputes over who controls it and how the public can hold developers accountable. Anthropic pushed to restrict military use of Cl",
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/technology/aiq/from-rogue-ai-agents-to-billionaire-power-plays-how-2026-turned-techs-strangest-moments-into-serious-questions-about-privacy-democracy-and-who-controls-our-digital-lives/articleshow/137034256.cms",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
+              "summary": "TOKYO: Asian markets were mixed on Friday (Dec 25) as investors weighed an extension of the US-China trade detente against renewed tensions over semiconductor chip exports, with Christmas holidays kee",
+              "source": "CNA",
+              "url": "https://www.channelnewsasia.com/east-asia/asian-markets-mixed-us-china-trade-truce-offsets-chip-tensions-6736811",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "South Korea customs agency says suspected AI hack exposed data of about 8,60,000 people",
+              "summary": "Authorities say hackers may have used artificial intelligence to breach the online customs declaration system, prompting emergency security measures.",
+              "source": "BusinessLine",
+              "url": "https://www.thehindubusinessline.com/info-tech/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-of-about-860000-people/article71855742.ece",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "How could US chip laws impact China and global trade?",
+              "summary": "U.S. legislation passed by Congress this week cracks down on Chinese access to advanced American chips used to train cutting-edge artificial intelligence systems.",
+              "source": "Hurriyet Daily News",
+              "url": "https://www.hurriyetdailynews.com/how-could-us-chip-laws-impact-china-and-global-trade-230985",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Do Bucks stay with doe and fawns?",
+              "summary": "Do Bucks Stay With Doe and Fawns?: Unveiling the Truth About Deer Family Dynamics The answer to Do Bucks stay with doe and fawns? is generally no. While deer families are often observed, bucks (male d",
+              "source": "Lifesciencesworld.com",
+              "url": "https://www.lifesciencesworld.com/do-bucks-stay-with-doe-and-fawns/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "India to host World Travel & Tourism Council Global Summit in 2027 after 22 years",
+              "summary": "India's tourism sector saw several policy and promotional initiatives in 2026, including the launch of Dekho Apna Desh 2.0 to promote lesser-known destinations and the National Digital Tourism Stack t",
+              "source": "Economictimes.com",
+              "url": "https://m.economictimes.com/industry/services/travel/india-to-host-world-travel-tourism-council-global-summit-in-2027-after-22-years/articleshow/137033677.cms",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "2026 Trend: A Move Away From Screens To Analog: According to the report, 67% of survey respondents a",
+          "summary": ""
+        },
+        {
+          "topic": "Show HN: AI Content Studio – open-source, looking for partners/developers: AI Content Studio has rea",
+          "summary": ""
+        },
+        {
+          "topic": "Bitcoin Jumps to $50k as Anthropic’s Claude Notes Fuel Rally Narrative: Bitcoin jumped 7.3% as Anthr",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "7120209a",
       "date": "2026-12-25",
       "generated_at": "2026-12-25T15:23:02.044850+08:00",
@@ -2672,107 +2771,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "13df55c7",
-      "date": "2026-11-25",
-      "generated_at": "2026-11-25T17:30:54.624510+08:00",
-      "headline": "今日 AI 新闻速览（50 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "Article: Engineering Around Non-Determinism: Evals, Grounding, and Release Gates for AI-Drafted Suspicious Reports",
-              "summary": "Moving GenAI into high-stakes production requires treating non-determinism as an engineering problem. This architectural blueprint shows engineering leaders and architects how to build trustworthy age",
-              "source": "InfoQ.com",
-              "url": "https://www.infoq.com/articles/llm-agent-architecture-evals-grounding/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "jt-coding-agent added to PyPI",
-              "summary": "Autonomous Multi-File Coding Agent powered by jt-memory (Episodic Scars) and jt-continual (Artificial Homeostasis & Pain-Driven Learning)",
-              "source": "Pypi.org",
-              "url": "https://pypi.org/project/jt-coding-agent/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "jt-coding-agent 0.1.0",
-              "summary": "Autonomous Multi-File Coding Agent powered by jt-memory (Episodic Scars) and jt-continual (Artificial Homeostasis & Pain-Driven Learning)",
-              "source": "Pypi.org",
-              "url": "https://pypi.org/project/jt-coding-agent/0.1.0/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "20,000 fake accounts, campaign cash: How China is 'targeting' Taiwan elections",
-              "summary": "Chinese interference in Taiwan's electoral process is evolving, with Beijing allegedly using campaign funding, fake social media accounts, artificial",
-              "source": "The Times of India",
-              "url": "https://timesofindia.indiatimes.com/world/rest-of-world/20000-fake-accounts-campaign-cash-how-china-is-targeting-taiwan-elections/articleshow/136125325.cms",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Harry Potter and the lookalike TV show: HBO series director reveals he copied the films and says similarities are intentional amid fan criticism",
-              "summary": "Harry Potter director Mark Mylod has revealed the similarities between his new series and the original films are 'no accident' as he addressed fan criticism.",
-              "source": "Dailymail.com",
-              "url": "https://www.dailymail.com/tvshowbiz/article-16317433/Harry-Potter-lookalike-TV-HBO-series-director-reveals-copied-films-says-similarities-intentional-amid-fan-criticism.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Sánchez settles the debate: 2030 World Cup final will be held in Spain",
-              "summary": "Speaking to Mundo Deportivo, the prime minister champions Spain’s stadiums as hosts for the decisive match and takes a political swipe following the controversy over the Barça star’s shirt.The de...",
-              "source": "Onefootball.com",
-              "url": "https://onefootball.com/en/news/sanchez-settles-the-debate-2030-world-cup-final-will-be-held-in-spain-43829418",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Expect a barrage of questions on why HSE boss was sacked",
-              "summary": "Inside Politics: No one has said precisely why the sacking of Anne O’Connor happened",
-              "source": "The Irish Times",
-              "url": "https://www.irishtimes.com/politics/2026/11/24/expect-an-absolute-barrage-of-questions-on-why-hse-boss-was-sacked/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "AI Agents Turn Customer Control Into New Advantage",
-              "summary": "The more money a company processes, the more data it collects, the more leverage it gains and the harder it becomes to displace. That, at least, was the pre-AI assumption. As artificial intelligence a",
-              "source": "pymnts.com",
-              "url": "https://www.pymnts.com/news/payments-innovation/2026/ai-agents-turn-customer-control-into-new-advantage/",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "The Chinese internet is celebrating Jensen Huang’s triumphant return to power at Nvidia: From commen",
-          "summary": ""
-        },
-        {
-          "topic": "Every free TradingView alternative on the internet (127) · hft.md: 127 free alternatives to TradingV",
-          "summary": ""
-        },
-        {
-          "topic": "2027: INEC warns against violent election slogans, fake PVC claims: The Independent National Elector",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-25T15:23:02.044850+08:00",
+  "last_updated": "2026-12-26T14:58:05.507523+08:00",
   "total_days": 28
 }
