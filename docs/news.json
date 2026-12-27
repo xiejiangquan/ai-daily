@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "abda3510",
+      "date": "2026-12-27",
+      "generated_at": "2026-12-27T14:50:46.429244+08:00",
+      "headline": "今日 AI 新闻速览（49 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "Zoho founder Sridhar Vembu on the ‘paradox’ of AI coding; says ‘world is still learning how to …’",
+              "summary": "Sridhar Vembu says AI can make programmers code faster, but that speed does not translate directly into team productivity. He notes that AI encourages developers to test multiple solutions, yet repeat",
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/zoho-founder-sridhar-vembu-on-the-paradox-of-ai-coding-says-world-is-still-learning-how-to-/articleshow/137055726.cms",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Humanity could lose control of AI in 2027, MIT expert warns as Elon Musk echoes concerns",
+              "summary": "The US billionaire predicts artificial intelligence will outperform almost every human in every task, while advances in mathematics and programming could enable AI systems to accelerate their own deve",
+              "source": "Protothema.gr",
+              "url": "https://en.protothema.gr/2026/12/26/humanity-could-lose-control-of-ai-in-2027-mit-expert-warns-as-elon-musk-echoes-concerns/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+              "summary": "An artificial intelligence-powered cyberattack on a central bank and UBS moving to Miami are among the 10 potential surprise scenarios Swiss private bank Syz Group imagines for markets in 2027.\nThe le",
+              "source": "Biztoc.com",
+              "url": "https://biztoc.com/x/86e824c21ffe03cc",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Neuro-Symbolic AI Integrating Neural Networks and Symbolic Reasoning",
+              "summary": "Neuro-Symbolic AI: Integrating Neural Networks and Symbolic Reasoning explores the convergence of two historically distinct paradigms in artificial intelligence―data-driven neural networks and logic-b",
+              "source": "Rlsbb.cc",
+              "url": "https://post.rlsbb.cc/neuro-symbolic-ai-integrating-neural-networks-and-symbolic-reasoning/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "‘More jigsaw than Jenga’: How will Ireland’s economy withstand the challenges of 2027?",
+              "summary": "AI’s threats to jobs, cybersecurity and financial systems, as well as rising interest rates and inflation, could test the State’s economic resilience",
+              "source": "The Irish Times",
+              "url": "https://www.irishtimes.com/business/2026/12/26/more-jigsaw-than-jenga-how-will-irelands-economy-withstand-the-challenges-of-2027/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Business winners and losers of 2026: Who was in, who was out as Ireland whistled past the graveyard",
+              "summary": "It was a year of corporate takeovers, an AI explosion and high-profile CEOs departing, some then being rehired, in dramatic circumstances",
+              "source": "The Irish Times",
+              "url": "https://www.irishtimes.com/business/2026/12/26/the-winners-and-losers-of-business-in-2026/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Commerce Department Moves to Close Domestic Loophole Allowing Chinese Firms to Rent U.S. AI Computing Power",
+              "summary": "The Department of Commerce (DOC) submitted a proposed rule titled “Restricting Foreign Country of Concern Access to U.S. Data Centers” on Dec. 16 – a day before Commerce Secretary Howard Lutnick testi",
+              "source": "Naturalnews.com",
+              "url": "https://www.naturalnews.com/2026-12-26-doc-close-loophole-chinese-firms-rent-computing.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Eight Food Categories Used to Address Chronic Digestive Problems Through Dietary Changes",
+              "summary": "Jen Broyles, a certified Integrative Nutrition Health Coach, has identified eight food categories she uses with clients experiencing chronic digestive issues, autoimmune conditions and inflammation [1",
+              "source": "Naturalnews.com",
+              "url": "https://www.naturalnews.com/2026-12-26-foods-used-to-address-chronic-digestive-problems.html",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "2026 Trend: A Move Away From Screens To Analog: According to the report, 67% of survey respondents a",
+          "summary": ""
+        },
+        {
+          "topic": "Show HN: AI Content Studio – open-source, looking for partners/developers: AI Content Studio has rea",
+          "summary": ""
+        },
+        {
+          "topic": "Bitcoin Jumps to $50k as Anthropic’s Claude Notes Fuel Rally Narrative: Bitcoin jumped 7.3% as Anthr",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "43ec1cd7",
       "date": "2026-12-26",
       "generated_at": "2026-12-26T14:58:05.507523+08:00",
@@ -2672,107 +2771,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "1ba31db5",
-      "date": "2026-11-26",
-      "generated_at": "2026-11-26T17:09:15.823494+08:00",
-      "headline": "今日 AI 新闻速览（49 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "The Slopnami is an accessibility problem",
-              "summary": "Automation that saves the sender time usually spends someone else’s. Disabled people have the least margin to absorb it.",
-              "source": "Soren.work",
-              "url": "https://www.soren.work/writing/the-slopnami-is-an-accessibility-problem/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Tidal bans AI-generated music and removes 29 million songs",
-              "summary": "Music streaming service Tidal is significantly tightening its policy on artificial intelligence. Starting December 9, it will no longer accept fully AI-generated tracks. Around 29 million existing tra",
-              "source": "Notebookcheck.net",
-              "url": "https://www.notebookcheck.net/Tidal-bans-AI-generated-music-and-removes-29-million-songs.1459690.0.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Black Friday shoppers face a surprising AI pricing twist",
-              "summary": "Black Friday shoppers have spent years hunting for the biggest discounts. But retailers are finding a new way to make customers pay more without necessarily losing their business.\nArtificial intellige",
-              "source": "Biztoc.com",
-              "url": "https://biztoc.com/x/fd7a7b57a12048bf",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "When Every Payments Company Has AI, What Separates the Winners?",
-              "summary": "Watch more: What’s Next in Payments With Carlos Carreido of WEX The payments industry’s artificial intelligence race is running into a differentiation problem. If every provider can deploy cutting-edg",
-              "source": "pymnts.com",
-              "url": "https://www.pymnts.com/news/payments-innovation/2026/when-every-payments-company-has-ai-what-separates-the-winners/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "EC Proposes to Boost Advanced Materials",
-              "summary": "The European Commission proposed an Advanced Materials for Europe agenda to make the EU the world's leader in inventing, producing, and using safer and more sustainable advanced materials by 2035.",
-              "source": "Ictbusiness.biz",
-              "url": "https://www.ictbusiness.biz/business/ec-proposes-to-boost-advanced-materials",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Puerto Rico beauty queen Jennifer Barreto becomes first mom to win Miss Universe but she’s slammed over response to AI question",
-              "summary": "“Congratulations to Miss Artificial Intelligence,” some Miss Universe viewers scoffed in response to Jennifer Barreto's win.",
-              "source": "New York Post",
-              "url": "https://nypost.com/2026/11/25/us-news/puerto-rico-beauty-queen-jennifer-barreto-becomes-first-mom-to-win-miss-universe-but-shes-slammed-over-response-to-ai-question/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "1/1/27: SF Union Square’s Great Holiday Tree’s Final Night (2026) - FREE",
-              "summary": "SF’s 2026 Union Square’s Great Holiday Tree (Nov. 27 – Jan. 1)\nMacy's\nFor generations, Union Square’s iconic Christmas tree has been a centerpiece of San Francisco’s holiday season, drawing visitors d",
-              "source": "Funcheap.com",
-              "url": "https://sf.funcheap.com/union-square-great-christmas-tree-final-night/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Parenting In The Digital Age: Are Parents Keeping Up With Their Children?",
-              "summary": "A child sits with a smartphone. Parents assume the child is watching an educational video, but the screen may expose them to strangers, cyberbullying or inappropriate content. Elsewhere, a parent stru",
-              "source": "Thechronicle.com.gh",
-              "url": "https://thechronicle.com.gh/parenting-in-the-digital-age-are-parents-keeping-up-with-their-children/",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "What Bing’s AI Actually Cites: 883,000 Citations Analyzed via @sejournal, @dodgejd: An analysis of 8",
-          "summary": ""
-        },
-        {
-          "topic": "The Chinese internet is celebrating Jensen Huang’s triumphant return to power at Nvidia: From commen",
-          "summary": ""
-        },
-        {
-          "topic": "Every free TradingView alternative on the internet (127) · hft.md: 127 free alternatives to TradingV",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-26T14:58:05.507523+08:00",
+  "last_updated": "2026-12-27T14:50:46.429244+08:00",
   "total_days": 28
 }
