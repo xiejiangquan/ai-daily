@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "bdb564fb",
+      "date": "2026-12-28",
+      "generated_at": "2026-12-28T15:42:31.163066+08:00",
+      "headline": "今日 AI 新闻速览（50 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "️ Arbeloa in trouble, transfer market heats up: today's front pages",
+              "summary": "Boxing Day leaves Álvaro Arbeloa on the ropes after Brighton’s 4-0 win, while the January transfer window sparks activity behind the scenes, with Yildiz, Balde and more transfer rumours in Spain an...",
+              "source": "Onefootball.com",
+              "url": "https://onefootball.com/en/news/arbeloa-in-trouble-transfer-market-heats-up-todays-front-pages-44029283",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "While Sam Altman argues that ChatGPT can often outperform most human doctors at diagnosis, Bipartisan Bill seeks to ban health insurance companies from using AI to ...",
+              "summary": "US senators introduced a bill requiring doctors, not AI, to decide health insurance claim denials. Insurers would disclose AI use to patients and name clinicians responsible for denials and appeals. P",
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/while-sam-altman-argues-that-chatgpt-can-often-outperform-most-human-doctors-at-diagnosis-bipartisan-bill-seeks-to-ban-health-insurance-companies-from-using-ai-to-/articleshow/137076897.cms",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "How Kimi Antonelli shocked the F1 world in 2026",
+              "summary": "There was no shortage of captivating storylines in motorsport this year – here's some of the most thrilling moments",
+              "source": "Yahoo Entertainment",
+              "url": "https://sports.yahoo.com/f1/articles/kimi-antonelli-shocked-f1-world-070100958.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "2026 - a year in which AI dominated the headlines",
+              "summary": "Whether it was warnings about the technology wiping out humanity, record-breaking stock market launches, threats to jobs, or rogue AI agents, hardly a day went by over the last year without an AI stor",
+              "source": "RTE",
+              "url": "https://www.rte.ie/news/business/2026/1227/1603756-2026-a-year-in-which-ai-dominated-the-headlines/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "RBI study flags 5 major banking service failures as customers face problems even after loan repayment",
+              "summary": "An RBI study identifies five major banking service failures behind 30.7% of customer complaints in FY26. Delayed refunds, recovery calls after loan repayment, loan closure delays, failed digital trans",
+              "source": "Livemint",
+              "url": "https://www.livemint.com/money/personal-finance/rbi-study-flags-5-major-banking-service-failures-as-customers-face-problems-even-after-loan-repayment-11798353112583.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Analiză The Guardian. În ciuda progresului uluitor al inteligenței artificiale, sporul de productivitate adus celor mai mari economii ale lumii este mai degrabă marginal. Spre deosebire de electricitate, computere, sau alte invenții care au remodelat civilizația, aceasta are două probleme majore – una legată de costuri și, mai importantă, una legată de încredere. Toată lumea se teme de AI.",
+              "summary": "Sondajele indică faptul că puțin sub un sfert dintre firme utilizează în prezent inteligența artificială, în ușoară creștere față de nivelul de 20% din primăvara acestui ani, dar gradul de utilizare a",
+              "source": "Biziday.ro",
+              "url": "https://www.biziday.ro/380313-2/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "YASED expects investment appetite to rise in 2027",
+              "summary": "International Investors Association (YASED) President Ali Fuat Orhonoğlu said investment appetite in Türkiye is expected to increase in 2027 as financing conditions gradually improve and economic grow",
+              "source": "Hurriyet Daily News",
+              "url": "https://www.hurriyetdailynews.com/yased-expects-investment-appetite-to-rise-in-2027-231048",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "AI-powered hack hits over 50 Chinese payment firms",
+              "summary": "Attackers altered code and ordered bank transfers; at least one ​company lost several million yuan",
+              "source": "BusinessLine",
+              "url": "https://www.thehindubusinessline.com/info-tech/ai-powered-hack-hits-over-50-chinese-payment-firms/article71861368.ece",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "2026 Trend: A Move Away From Screens To Analog: According to the report, 67% of survey respondents a",
+          "summary": ""
+        },
+        {
+          "topic": "Show HN: AI Content Studio – open-source, looking for partners/developers: AI Content Studio has rea",
+          "summary": ""
+        },
+        {
+          "topic": "Bitcoin Jumps to $50k as Anthropic’s Claude Notes Fuel Rally Narrative: Bitcoin jumped 7.3% as Anthr",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "abda3510",
       "date": "2026-12-27",
       "generated_at": "2026-12-27T14:50:46.429244+08:00",
@@ -2672,107 +2771,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "8dd1dd02",
-      "date": "2026-11-27",
-      "generated_at": "2026-11-27T17:25:09.943853+08:00",
-      "headline": "今日 AI 新闻速览（49 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "Xpeng targets 2026 year-end mass production for Iron humanoid robot",
-              "summary": "Chinese electric vehicle (EV) maker Xpeng held its AI Day 2026 in Guangzhou, China, on November 25, sharing its latest developments in physical artificial intelligence (AI), with its Iron humanoid rob",
-              "source": "Digitimes",
-              "url": "https://www.digitimes.com/news/a20261126PD200/xpeng-humanoid-robot-production-2026.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Mint Explainer | AI, global headwinds test campus hiring for the class of 2027",
-              "summary": "Placement cells are widening recruiter outreach while firms rely on pre-placement offers across engineering and MBA campuses.",
-              "source": "Livemint",
-              "url": "https://www.livemint.com/companies/iit-placements-2027-hiring-trends-salaries-ai-jobs-11795668053761.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Apple removes app developed by one of 'China’s AI Tigers’ Minimax; investigators say its chatbots sent inappropriate messages to …",
-              "summary": "Apple has removed the Talkie app from its App Store following concerns about inappropriate content involving children. MiniMax, the app's developer, has faced ongoing scrutiny regarding the applicatio",
-              "source": "The Times of India",
-              "url": "https://timesofindia.indiatimes.com/technology/tech-news/apple-removes-app-developed-by-one-of-chinas-ai-tigers-minimax-investigators-say-its-chatbots-sent-inappropriate-messages-to-/articleshow/136185467.cms",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Hexagons for nutrients: Supreme court asks FSSAI to tighten front packet labelling",
-              "summary": "The Supreme Court has instructed the Food Safety and Standards Authority of India to change nutrient labeling practices. It mandated the use of total sugars and saturated fat in front-of-package label",
-              "source": "The Times of India",
-              "url": "https://timesofindia.indiatimes.com/india/hexagons-for-nutrients-supreme-court-asks-fssai-to-tighten-front-packet-labelling/articleshow/136185385.cms",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Nvidia halts server shipments to 4 Southeast Asian countries amid chip scandal; China not on list: Report",
-              "summary": "Nvidia has instructed its manufacturing partners to stop shipping servers containing its advanced chips to Malaysia, Singapore, Thailand and Indonesia,",
-              "source": "The Times of India",
-              "url": "https://timesofindia.indiatimes.com/business/international-business/nvidia-halts-server-shipments-to-4-southeast-asian-countries-amid-chip-scandal-china-not-on-list-report/articleshow/136185184.cms",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "A Thanksgiving thank you from your local sportswriter | Richards",
-              "summary": "The stories are great. The people behind them are better. A Thanksgiving thank you to the Lenawee County sports community.",
-              "source": "Lenconnect.com",
-              "url": "https://www.lenconnect.com/story/sports/2026/11/26/quinn-richards-a-local-sportswriters-thanksgiving-thank-you/92884658007/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "78% of Firms With Multiple Payment Capabilities See Improved Conversion",
-              "summary": "A shopper who hands a purchase to an artificial intelligence (AI) assistant also hands the merchant a new job at checkout: recognizing the customer behind the software. That’s the third key finding in",
-              "source": "pymnts.com",
-              "url": "https://www.pymnts.com/news/payments-innovation/2026/78-percent-of-firms-with-multiple-payment-capabilities-see-improved-conversion/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Top 8 cities need 260 mn sq ft additional office space to meet ideal per employee density norm: Report",
-              "summary": "About 260 million sq ft of additional office space will be required in the top eight cities to achieve a density benchmark of 100 sq ft per employee, according to Cushman & Wakefield",
-              "source": "BusinessLine",
-              "url": "https://www.thehindubusinessline.com/news/real-estate/top-8-cities-need-260-mn-sq-ft-additional-office-space-to-meet-ideal-per-employee-density-norm-report/article71745315.ece",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "What Bing’s AI Actually Cites: 883,000 Citations Analyzed via @sejournal, @dodgejd: An analysis of 8",
-          "summary": ""
-        },
-        {
-          "topic": "The Chinese internet is celebrating Jensen Huang’s triumphant return to power at Nvidia: From commen",
-          "summary": ""
-        },
-        {
-          "topic": "Every free TradingView alternative on the internet (127) · hft.md: 127 free alternatives to TradingV",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-27T14:50:46.429244+08:00",
+  "last_updated": "2026-12-28T15:42:31.163066+08:00",
   "total_days": 28
 }
