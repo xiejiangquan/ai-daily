@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "9f4753ea",
+      "date": "2026-12-29",
+      "generated_at": "2026-12-29T15:52:53.955761+08:00",
+      "headline": "今日 AI 新闻速览（50 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "Bitcoin slips under $50,000 as China chip curbs dent appetite",
+              "summary": "The largest cryptocurrency fell as much as 2.9% to $48,210 in Asian trading after climbing to $50,290 late Sunday; Ether and the broader crypto market have also come under pressure",
+              "source": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-28/bitcoin-btc-50-000-china-chip-curbs-dent-appetite-cryptocurrency",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Belgium's French speaking region's government hit by major cybersecurity incident",
+              "summary": "BRUSSELS, Dec 28 : Belgium's French-speaking region's government, which runs schools, state-owned culture and sports infrastructure and services, was hit by a \"major cybersecurity incident,\" Minister-",
+              "source": "CNA",
+              "url": "https://www.channelnewsasia.com/business/belgiums-french-speaking-regions-government-hit-major-cybersecurity-incident-6739291",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Three New AI Models Were Reportedly Released Every Day In Q4 — But Anthropic, OpenAI, Google And xAI Weren’t The Biggest Developers",
+              "summary": "228 AI models were released in Q4, up from 61 in Q2 to 118 in Q3, according to SemiAnalysis.\n- Still, development costs, including frontier development, continue to surge rapidly.\n- ANT stock rose sha",
+              "source": "Biztoc.com",
+              "url": "https://biztoc.com/x/56f68b582141d1df",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "10 Stock Markets to Watch in 2027 as AI Jitters, Higher Interest Rates and Oil Shocks Rattle Global Investors",
+              "summary": "AI spending, interest rates, oil prices and geopolitics will shape 10 major stock markets in 2027, with strategists forecasting gains but warning of sharp uncertainty.",
+              "source": "Ibtimes.com.au",
+              "url": "https://www.ibtimes.com.au/10-stock-markets-shaping-global-outlook-2027-1882084",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Is red light better than green light for deer?",
+              "summary": "Is Red Light Better Than Green Light for Deer? A Comprehensive Guide The question of Is red light better than green light for deer? is a complex one, but research suggests that red light is generally ",
+              "source": "Lifesciencesworld.com",
+              "url": "https://www.lifesciencesworld.com/is-red-light-better-than-green-light-for-deer/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Human advice will still matter in AI-driven investment world: Jones George",
+              "summary": "Geojit Financial MD Jones George: AI can help analyse portfolios, identify concentration risks, detect changes in investment behaviour and assist advisers in making more informed recommendations, said",
+              "source": "Business Standard",
+              "url": "https://www.business-standard.com/markets/interviews/human-advice-will-still-matter-in-ai-driven-investment-world-jones-george-126122800346_1.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t…",
+              "summary": "Microsoft CEO Satya Nadella warns artificial intelligence progress must prioritize human well-being and accountability.",
+              "source": "Biztoc.com",
+              "url": "https://biztoc.com/x/1982f766ebd6b6a4",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Hollywood inches towards acceptance of AI",
+              "summary": "\"If actors are working with filmmakers that are working ethically and collaboratively, it actually massively broadens out a lot more projects to get made,\" said director Coerte Voorhees.",
+              "source": "CNA",
+              "url": "https://www.channelnewsasia.com/lifestyle/entertainment/ai-acceptance-hollywood-val-kilmer-6739231",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "2026 Trend: A Move Away From Screens To Analog: According to the report, 67% of survey respondents a",
+          "summary": ""
+        },
+        {
+          "topic": "Show HN: AI Content Studio – open-source, looking for partners/developers: AI Content Studio has rea",
+          "summary": ""
+        },
+        {
+          "topic": "Bitcoin Jumps to $50k as Anthropic’s Claude Notes Fuel Rally Narrative: Bitcoin jumped 7.3% as Anthr",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "bdb564fb",
       "date": "2026-12-28",
       "generated_at": "2026-12-28T15:42:31.163066+08:00",
@@ -2672,107 +2771,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "8fb5b513",
-      "date": "2026-11-28",
-      "generated_at": "2026-11-28T16:39:51.434493+08:00",
-      "headline": "今日 AI 新闻速览（49 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "Lowe's Black Friday Doorbuster Deals: Up to 55% off + free shipping w/ $25",
-              "summary": "A new selection of Black Friday Doorbusters has just dropped at Lowe's, with big discounts on appliances, outdoor power equipment, holiday decor, and smart home gear. One of  the biggest markdowns is ",
-              "source": "Dealnews.com",
-              "url": "https://www.dealnews.com/Lowes-Black-Friday-Doorbuster-Deals-Up-to-55-off-free-shipping-w-25/22436791.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Zcash Developers Race to Secure Crypto. Can Quantum Computing Break Bitcoin?",
-              "summary": "Key takeaways Zcash development team Zakura (November 26) called for accelerated retirement of the older Sapling privacy pool, which it estimated held about 400,000 ZEC. A November 27 dashboard snapsh",
-              "source": "newsBTC",
-              "url": "https://www.newsbtc.com/crypto-news/quantum-computing-crypto/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "SAP’s AI strategy leads to Massive Layoffs of over 10,000 Employees",
-              "summary": "SAP is set to cut over 10,000 jobs as it shifts its focus towards artificial intelligence integration in its products.\nThe post SAP’s AI strategy leads to Massive Layoffs of over 10,000 Employees appe",
-              "source": "Nextbigwhat.com",
-              "url": "https://nextbigwhat.com/saps-ai-strategy-leads-to-massive-layoffs-of-over-10000-employees/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "interpack China 2026 Grandly Opens in Shanghai Today, Bringing the Global Packaging Industry Chain Together",
-              "summary": "interpack China 2026 opened on 16 November 2026 at the Shanghai New International Expo Centre (SNIEC). The show is jointly organised by Messe Düsseldorf ...",
-              "source": "Antaranews.com",
-              "url": "https://en.antaranews.com/news/445787/interpack-china-2026-grandly-opens-in-shanghai-today-bringing-the-global-packaging-industry-chain-together",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Only 20-30% of eligible Indian exports use FTA benefits: RBI Governor",
-              "summary": "Sanjay Malhotra urged MSMEs to look beyond domestic markets, saying better use of trade agreements, higher productivity and formalisation could support the sector's next phase of growth",
-              "source": "Business Standard",
-              "url": "https://www.business-standard.com/economy/news/india-exports-fta-benefits-msmes-sanjay-malhotra-rbi-126112700520_1.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Swiggy cuts 340 Instamart roles as quick-commerce unit restructures",
-              "summary": "Restructuring comes as quarterly order value rises 16.7% and contribution margin narrows to -1.0%, sources say",
-              "source": "Business Standard",
-              "url": "https://www.business-standard.com/companies/news/swiggy-instamart-cuts-340-jobs-restructuring-gen-ai-profitability-126112700516_1.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Developing AI to Detect Pain in Horses",
-              "summary": "From Equine Science Update, Posted by Mark Andrews: https://equinescienceupdate.blogspot.com/2026/09/developing-ai-to-detect-pain-in-horses.html Recognising pain in horses is one of the greatest chall",
-              "source": "Equinechronicle.com",
-              "url": "http://www.equinechronicle.com/developing-ai-to-detect-pain-in-horses/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Black Friday will put AI shopping agents to the test. Consumers aren’t buying it yet",
-              "summary": "Retailers have spent the year wiring their sites for AI agents, but the holiday season is shaping up as more dress rehearsal than debut.",
-              "source": "Fortune",
-              "url": "https://fortune.com/2026/11/27/black-friday-ai-agentic-shopping-consumer-trust/",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "The 151 Best Black Friday Tech Deals From Apple, Asus, Lenovo, Samsung, and More: Black Friday is ju",
-          "summary": ""
-        },
-        {
-          "topic": "What Bing’s AI Actually Cites: 883,000 Citations Analyzed via @sejournal, @dodgejd: An analysis of 8",
-          "summary": ""
-        },
-        {
-          "topic": "The Chinese internet is celebrating Jensen Huang’s triumphant return to power at Nvidia: From commen",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-28T15:42:31.163066+08:00",
+  "last_updated": "2026-12-29T15:52:53.955761+08:00",
   "total_days": 28
 }
