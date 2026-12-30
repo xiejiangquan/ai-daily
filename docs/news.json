@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "4bf9d8e8",
+      "date": "2026-12-30",
+      "generated_at": "2026-12-30T15:36:03.893113+08:00",
+      "headline": "今日 AI 新闻速览（49 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "Mitsotakis, skiing, the elections and the Motion of No Confidence, Alexis’s move, the golden store on Voukourestiou Street, the French owners of Hermès and the generals",
+              "summary": "Hello. The focus in the coming days, beyond the usual essentials of New Year’s Eve celebrations, outings and presents, is on tomorrow’s Cabinet meeting. Based on what we know so far—and what we are he",
+              "source": "Protothema.gr",
+              "url": "https://en.protothema.gr/2026/12/29/mitsotakis-skiing-the-elections-and-the-motion-of-no-confidence-alexiss-move-the-golden-store-on-voukourestiou-street-the-french-owners-of-hermes-and-the-generals/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "RBI Flags Growing Dependence Of NBFCs On Bank Funding, Urges Stronger Governance & Customer Protection",
+              "summary": "The RBI has urged NBFCs to strengthen governance, risk management, customer protection and cybersecurity amid rising lending activity and growing dependence on banks. It also called for diversified fu",
+              "source": "Free Press Journal",
+              "url": "https://www.freepressjournal.in/business/rbi-flags-growing-dependence-of-nbfcs-on-bank-funding-urges-stronger-governance-customer-protection",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Can you feed grape nuts to birds?",
+              "summary": "Can You Feed Grape Nuts to Birds? A Bird Lover’s Guide The simple answer is yes, you can feed Grape-Nuts cereal to birds, but preparation and moderation are key to ensuring it’s a safe and beneficial ",
+              "source": "Lifesciencesworld.com",
+              "url": "https://www.lifesciencesworld.com/can-you-feed-grape-nuts-to-birds/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "AI regulation: India needs better coordination of existing laws before introducing new rules",
+              "summary": "Much of what's needed to govern artificial intelligence can be done through existing institutions. India’s next task is to ensure that individually justified interventions do not add up to a more burd",
+              "source": "Livemint",
+              "url": "https://www.livemint.com/opinion/online-views/ai-regulation-india-needs-better-coordination-of-existing-laws-before-introducing-new-rules-11798448835532.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "The machine does the work. Your advisor remains your confidant.",
+              "summary": "Agentic AI is automating routine wealth management tasks, but empathy, judgement and accountability remain human responsibilities as investors navigate increasingly complex financial decisions.",
+              "source": "Livemint",
+              "url": "https://www.livemint.com/money/personal-finance/agentic-ai-wealth-management-human-advisors-2027-11798467080124.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Can hedgehogs have sugar water?",
+              "summary": "Can Hedgehogs Have Sugar Water? Is It Safe? No, hedgehogs should NOT have sugar water. It offers no nutritional benefit and can be harmful to their health, potentially leading to serious conditions li",
+              "source": "Lifesciencesworld.com",
+              "url": "https://www.lifesciencesworld.com/can-hedgehogs-have-sugar-water/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Ant Group robotics unit raises CNY6 billion in Series A financing",
+              "summary": "Robbyant's Series A financing highlights China's growing investment in robotics and embodied artificial intelligence (AI), with implications for manufacturers, logistics operators, and service provide",
+              "source": "Digitimes",
+              "url": "https://www.digitimes.com/news/a20261229PD226/financing-ant-group-technology-development-data.html",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Shanghai's 10-trillion-parameter AI dream runs into China's chip crunch",
+              "summary": "Shanghai wants its artificial intelligence industry to exceed CNY850 billion (about US$127 billion) by 2028 and is backing an effort to develop a foundation model with 10 trillion parameters, several ",
+              "source": "Digitimes",
+              "url": "https://www.digitimes.com/news/a20261229VL217/shanghai-2028-training-chips-2025.html",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "The Most Dangerous People on the Internet in 2026: From AI leaders to Iranian hackers, here are the ",
+          "summary": ""
+        },
+        {
+          "topic": "“I Was Vilified For Decades After I Came Out” – Martina Navratilova Addresses ‘Transphobic’ Accusati",
+          "summary": ""
+        },
+        {
+          "topic": "2026 Trend: A Move Away From Screens To Analog: According to the report, 67% of survey respondents a",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "9f4753ea",
       "date": "2026-12-29",
       "generated_at": "2026-12-29T15:52:53.955761+08:00",
@@ -2672,107 +2771,8 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "id": "0ec27783",
-      "date": "2026-11-29",
-      "generated_at": "2026-11-29T16:17:17.536948+08:00",
-      "headline": "今日 AI 新闻速览（49 条）",
-      "sections": [
-        {
-          "title": "今日要闻",
-          "items": [
-            {
-              "title": "Kyrgyzstan Is Losing Its Glaciers. Now Locals Are Making Their Own.",
-              "summary": "As mountain villages in Kyrgyzstan dry up in the summer due to receding glaciers, an innovative way to store water through the winter months is being adopted in Kyrgyzstan's high-altitude settlements.",
-              "source": "Radio Free Europe/ Radio Liberty",
-              "url": "https://www.rferl.org/a/kyrgyzstan-artificial-glaciers-melting-ice-innovation-global-warming/33907447.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Are dolphins or orcas smarter?",
-              "summary": "Are Dolphins or Orcas Smarter? A Deep Dive into Marine Intelligence The question of Are dolphins or orcas smarter? is complex, but neurological studies and behavioral observations suggest that while b",
-              "source": "Lifesciencesworld.com",
-              "url": "https://www.lifesciencesworld.com/are-dolphins-or-orcas-smarter/",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "☕️ Mou, carrot and stick, Copa Libertadores and today's 5️⃣ stories",
-              "summary": "Today we'll be buzzing with excitement for the Libertadores final, with blockbuster matches in Spain, England, France, Germany and Italy too. But Saturday also brings us five juicy stories to kick off",
-              "source": "Onefootball.com",
-              "url": "https://onefootball.com/en/news/mou-carrot-and-stick-copa-libertadores-and-todays-5-stories-43855788",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "AI-led analytics, risk-based screening to shape future of employee verification: KPMG",
-              "summary": "AI-driven analytics and continuous monitoring will transform employee background verification, expanding proactive risk-based screening for gig, contract, and remote workers.",
-              "source": "BusinessLine",
-              "url": "https://www.thehindubusinessline.com/info-tech/ai-led-analytics-risk-based-screening-to-shape-future-of-employee-verification-kpmg/article71753908.ece",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Near Certainty Vera Rubin Found a Pluto Like Dwarf Planet",
-              "summary": "Vera C. Rubin Observatory has spotted 2026 ED138 a large, bright trans-Neptunian object that scientists have identified as a dwarf planet candidate. The observations were announced today by the Intern",
-              "source": "Next Big Future",
-              "url": "https://www.nextbigfuture.com/2026/11/likely-found-a-pluto-like-dwarf-planet.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Boris Vujčić: Interview with Kurier",
-              "summary": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purch",
-              "source": "Europa.eu",
-              "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "'2027 Could Be Worse Than Covid': AI Expert Issues Warning, Advises Families To Prepare",
-              "summary": "Nikola Jurkovic, a member of the technical staff at METR, a non-profit that evaluates advanced AI platforms for potential risks, is concerned about the rapid progress of artificial intelligence. He sa",
-              "source": "Biztoc.com",
-              "url": "https://biztoc.com/x/06b0755af3214860",
-              "tags": [
-                "AI"
-              ]
-            },
-            {
-              "title": "Swiggy Instamart to lay off 340 employees amid mounting losses, growing competition: Here's who will be impacted",
-              "summary": "Swiggy's Instamart is laying off at least 340 employees as part of a business restructuring exercise amid growing competition and mounting losses. The move comes as the quick-commerce platform looks t",
-              "source": "Livemint",
-              "url": "https://www.livemint.com/companies/news/swiggy-instamart-to-lay-off-340-employees-amid-mounting-losses-growing-competition-heres-who-will-be-impacted-11795850655855.html",
-              "tags": [
-                "AI"
-              ]
-            }
-          ]
-        }
-      ],
-      "x_highlights": [
-        {
-          "topic": "The 157 Best Black Friday Tech Deals From Apple, Asus, Lenovo, Samsung, and More: Black Friday is he",
-          "summary": ""
-        },
-        {
-          "topic": "The 151 Best Black Friday Tech Deals From Apple, Asus, Lenovo, Samsung, and More: Black Friday is ju",
-          "summary": ""
-        },
-        {
-          "topic": "What Bing’s AI Actually Cites: 883,000 Citations Analyzed via @sejournal, @dodgejd: An analysis of 8",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-29T15:52:53.955761+08:00",
+  "last_updated": "2026-12-30T15:36:03.893113+08:00",
   "total_days": 28
 }
