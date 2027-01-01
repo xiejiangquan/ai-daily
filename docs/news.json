@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "id": "37da3e14",
+      "date": "2027-01-01",
+      "generated_at": "2027-01-01T15:51:29.006028+08:00",
+      "headline": "今日 AI 新闻速览（50 条）",
+      "sections": [
+        {
+          "title": "今日要闻",
+          "items": [
+            {
+              "title": "India’s balance of payments set to turn surplus in FY27, says RBI",
+              "summary": "The central bank cited recovering portfolio investments, stronger direct investment and resilient remittances as key supports for the projected turnaround",
+              "source": "BusinessLine",
+              "url": "https://www.thehindubusinessline.com/economy/indias-balance-of-payments-set-to-turn-surplus-in-fy27-says-rbi/article71875799.ece",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Healers at the forefront: Times Health Excellence Awards Telangana and AP 2026 honours medical pioneers",
+              "summary": "The seventh Times Health Excellence Awards Telangana and AP 2026 celebrated healthcare professionals and institutions from both states at a Hyderabad gathering. The programme honoured medical leaders ",
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/health/healers-at-the-forefront-times-health-excellence-awards-telangana-and-ap-2026-honours-medical-pioneers/articleshow/137191901.cms",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "India's proposed sentencing framework: What the Law Commission has recommended and what it means",
+              "summary": "The 23rd Law Commission proposed 35 sentencing guidelines, a ten-step method and a judicial checklist to help courts decide punishments. It recommended a National Sentencing Council to advance researc",
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/legal/news/indias-proposed-sentencing-framework-what-the-law-commission-has-recommended-and-what-it-means/articleshow/137192188.cms",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "South Africa's AI policy failed because of AI. Can the country still catch up? | The Citizen",
+              "summary": "SA's attempt to prepare for the AI era stumbled at the first hurdle when the government's draft AI policy had to be withdrawn",
+              "source": "Auburn Citizen",
+              "url": "https://www.citizen.co.za/lifestyle/technology/south-africas-ai-policy-failed-because-of-ai-can-the-country-still-catch-up/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Do hedgehogs like hay or straw?",
+              "summary": "Do Hedgehogs Like Hay or Straw? Decoding the Ideal Bedding Choice Neither hay nor straw is generally recommended as primary bedding for hedgehogs. While sometimes used as enrichment materials, they po",
+              "source": "Lifesciencesworld.com",
+              "url": "https://www.lifesciencesworld.com/do-hedgehogs-like-hay-or-straw/",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "AI Is Making Hackers Faster, Smarter — And America’s Digital Defenses May Not Be Ready, Experts…",
+              "summary": "Artificial Intelligence is accelerating cyberattacks, exposing weaknesses in U.S. infrastructure and cybersecurity defenses.",
+              "source": "Biztoc.com",
+              "url": "https://biztoc.com/x/372f1eab1a8aae6a",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One",
+              "summary": "Anthropic (NASDAQ:ANT) has only been a public company since November, and it hasn't had many quiet days. The developer of the Claude artificial intelligence (AI) models raised $81.3 billion in its ini",
+              "source": "Biztoc.com",
+              "url": "https://biztoc.com/x/3faa2518985d4f68",
+              "tags": [
+                "AI"
+              ]
+            },
+            {
+              "title": "NRG Plans $3.2 Billion Texas Gas Plant to Power AI Data Center",
+              "summary": "NRG Energy has secured a long-term power purchase agreement with an undisclosed global cloud computing and artificial intelligence company, underpinning plans to build a $3.2 billion natural gas-fired",
+              "source": "Biztoc.com",
+              "url": "https://biztoc.com/x/b7c74de2d2f1de94",
+              "tags": [
+                "AI"
+              ]
+            }
+          ]
+        }
+      ],
+      "x_highlights": [
+        {
+          "topic": "The 8 best Brand24 alternatives for social listening in 2027: Brand24 dominates the social media lis",
+          "summary": ""
+        },
+        {
+          "topic": "Keywords Everywhere: A Powerful Keyword Research Tool For SEO, Content Marketing, And Digital Growth",
+          "summary": ""
+        },
+        {
+          "topic": "Why is everyone making the same game?: On the Déjà vu every time I open a social media feed",
+          "summary": ""
+        }
+      ]
+    },
+    {
       "id": "58808611",
       "date": "2026-12-31",
       "generated_at": "2026-12-31T15:40:56.551147+08:00",
@@ -2773,6 +2872,6 @@
       ]
     }
   ],
-  "last_updated": "2026-12-31T15:40:56.551147+08:00",
-  "total_days": 28
+  "last_updated": "2027-01-01T15:51:29.006028+08:00",
+  "total_days": 29
 }
